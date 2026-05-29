@@ -94,7 +94,7 @@ namespace TrayScanStandard.Mediator.Handlers
                                     )
                                 .Map(s =>
                                 {
-                                    logger.LogInformation("检测{idx}图片", s.s);
+            logger.LogInformation(Loc.Get("LogDetectingImage"), s.s);
                                     // 解析二维码
                                     return vMWebAIClient.DetectCodesV1Async(s.s, s.Item2);
                                 })
@@ -116,7 +116,7 @@ namespace TrayScanStandard.Mediator.Handlers
 
                 ;
 
-            logger.LogInformation("识别完毕，待推送");
+            logger.LogInformation(Loc.Get("LogRecognitionFinished"));
             res.Iter(s =>
                     s.Zip(scanCameraService.Image2DViewModels)
                     .Iter(d =>
@@ -125,7 +125,7 @@ namespace TrayScanStandard.Mediator.Handlers
                         d.Item2.TempResult = new CodeDetectResult(d.Item1.ToArr());
                     })
             );
-            logger.LogInformation("推送完成 获取结果");
+            logger.LogInformation(Loc.Get("LogPushCompleted"));
 
             var res1 = res.Map(r =>
                 r.SelectMany(s => s)
@@ -134,7 +134,7 @@ namespace TrayScanStandard.Mediator.Handlers
 
 
 
-            logger.LogInformation("保存数据帧");
+            logger.LogInformation(Loc.Get("LogSavingDataFrame"));
 
             //from f in dataFilenames
             //from detectResult in res1
@@ -186,7 +186,7 @@ namespace TrayScanStandard.Mediator.Handlers
                     }
                     catch (Exception ex)
                     {
-                        logger.LogError(ex, "存数据帧错误");
+            logger.LogError(ex, Loc.Get("LogSaveDataFrameError"));
                     }
                     
 
@@ -196,7 +196,7 @@ namespace TrayScanStandard.Mediator.Handlers
 
             // 清空一下？
             imageDisplayViewModel.XYLStation.ClearStage();
-            logger.LogInformation("清空数据，推送新数据");
+            logger.LogInformation(Loc.Get("LogClearAndPushNewData"));
             //Dispatcher.CurrentDispatcher.Invoke(new Action(() =>
             res1.Iter(s =>
                 s.Channels.Iter
@@ -204,7 +204,7 @@ namespace TrayScanStandard.Mediator.Handlers
                     )
              );
             //));
-            logger.LogInformation("返回数据");
+            logger.LogInformation(Loc.Get("LogReturnData"));
             foreach (var item in scanCameraService.Image2DViewModels)
             {
                 item.Update();

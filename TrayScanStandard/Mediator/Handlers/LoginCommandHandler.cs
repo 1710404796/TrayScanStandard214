@@ -40,7 +40,7 @@ namespace TrayScanStandard.Mediator.Handlers
             var user = users.FirstOrDefault(u => u.Password == request.userId);
             if (user == null)
             {
-                MessageBox.Show("用户不存在，请检查输入的ID卡号是否正确。", "登录失败", MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show(Loc.Get("UserNotFoundLogin"), Loc.Get("LoginFailedTitle"), MessageBoxButton.OK, MessageBoxImage.Error);
                 return false;
             }
             var roles = await userManager.GetUserRolesAsync(user);

@@ -15,7 +15,8 @@ namespace TrayScanStandard.Mediator.Handlers
         {
             if (request.SaveLog)
                 await mediator.Send(new AddToWarningCommand(request.Message));
-            return MessageBox.Show(request.Message, request.Caption,
+            var caption = string.IsNullOrWhiteSpace(request.Caption) ? Loc.Get("Prompt") : request.Caption;
+            return MessageBox.Show(request.Message, caption,
                 request.Button,
                 MessageBoxImage.Warning,
                 MessageBoxResult.None,
@@ -32,7 +33,8 @@ namespace TrayScanStandard.Mediator.Handlers
         public async Task<MessageBoxResult> Handle(InformationBoxCommand request, CancellationToken cancellationToken)
         {
 
-            return MessageBox.Show(request.Message, request.Caption,
+            var caption = string.IsNullOrWhiteSpace(request.Caption) ? Loc.Get("Prompt") : request.Caption;
+            return MessageBox.Show(request.Message, caption,
                 request.Button,
                 MessageBoxImage.Information,
                 MessageBoxResult.None,
@@ -49,7 +51,7 @@ namespace TrayScanStandard.Mediator.Handlers
     {
         public Task<MessageBoxResult> Handle(PlcDataWarningBoxCommand request, CancellationToken cancellationToken)
         {
-            return mediator.Send(new WarningBoxCommand($"PLC数据校验: \n{request.Message}", request.Caption, request.Button, request.SaveLog));
+            return mediator.Send(new WarningBoxCommand($"{Loc.Get("PLCDataVerification")}: \n{request.Message}", request.Caption, request.Button, request.SaveLog));
 
         }
     }
@@ -63,7 +65,7 @@ namespace TrayScanStandard.Mediator.Handlers
     {
         public Task<MessageBoxResult> Handle(WcsDataWarningBoxCommand request, CancellationToken cancellationToken)
         {
-            return mediator.Send(new WarningBoxCommand($"WCS返回数据校验: \n{request.Message}", request.Caption, request.Button, request.SaveLog));
+            return mediator.Send(new WarningBoxCommand($"{Loc.Get("WCSReturnsDataVerification")}: \n{request.Message}", request.Caption, request.Button, request.SaveLog));
         }
     }
 }

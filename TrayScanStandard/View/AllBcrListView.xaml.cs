@@ -314,12 +314,12 @@ namespace TrayScanStandard.View
             {
                 // 发送检测命令，获取结果
                 var res = await meditor.Send(new DetectCCDCommand(MainStorage.SelectBattery));
-                logger.LogInformation("结果: {0}", res);
+                logger.LogInformation(Loc.Get("LogResult"), res);
 
                 res.Match(
                     Right: r =>
                     {
-                        logger.LogInformation("结果: {0}", r.Channels);
+                        logger.LogInformation(Loc.Get("LogResult"), r.Channels);
                     },
                     Left: l =>
                     {

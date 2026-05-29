@@ -5,33 +5,38 @@
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:TrayScanStandard.View"
       xmlns:lang="clr-namespace:TrayScanStandard.Properties"
+      xmlns:i18n="clr-namespace:TrayScanStandard"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="UserManagerView">
 
-    <Grid>
+    <Grid Margin="20">
 
         <Grid.RowDefinitions>
-            <RowDefinition Height="60"/>
+            <RowDefinition Height="Auto"/>
             <RowDefinition/>
         </Grid.RowDefinitions>
 
-        <StackPanel Orientation="Horizontal">
+        <StackPanel Orientation="Vertical">
+            <TextBlock Text="{i18n:Loc Key=NavigationUserManagement}"
+                       FontSize="24"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,16"
+                       Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"/>
 
-            <Button Name="AddUser" Click="AddUser_Click" Margin="10">添加用户</Button>
+            <StackPanel Orientation="Horizontal">
+                <Button Name="AddUser" Click="AddUser_Click" Margin="0,0,12,0" MinWidth="120" Height="34" Content="{i18n:Loc Key=AddUser}" />
 
-            <Button Name="DelUser" Click="DelUser_Click" Margin="10">删除用户</Button>
-
-            <!--<Button Name="EditUser" Click="EditUser_Click" Margin="10">修改用户</Button>-->
+                <Button Name="DelUser" Click="DelUser_Click" MinWidth="120" Height="34" Content="{i18n:Loc Key=DeleteUser}" />
+            </StackPanel>
         </StackPanel>
 
-        <!--<StackPanel Orientation="Horizontal">
-            <TextBlock Width="120" VerticalAlignment="Center" Margin="205,10,5,10" Foreground="Black">用户名：</TextBlock>
-            <TextBox x:Name="UserInfo" Height="30" Width="100" Margin="5,10,10,10"></TextBox>
-            <Button x:Name="Select" Content="查询" Width="150" Click="Select_Click"/>
-        </StackPanel>-->
-
-        <ScrollViewer Grid.Row="1" Loaded="ScrollViewer_Loaded" >
+        <Border Grid.Row="1"
+                Margin="0,16,0,0"
+                Padding="12"
+                CornerRadius="10"
+                Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+            <ScrollViewer Loaded="ScrollViewer_Loaded">
             <DataGrid 
             Name="ddShow"
             AutoGenerateColumns="False" 
@@ -46,15 +51,16 @@
 
                 <DataGrid.Columns>
                 
-                    <DataGridTextColumn Header="用户名" Width="150"  Binding="{Binding LinxUser.UserName, UpdateSourceTrigger=PropertyChanged}"/>
+                    <DataGridTextColumn Header="{i18n:Loc Key=Username}" Width="150"  Binding="{Binding LinxUser.UserName, UpdateSourceTrigger=PropertyChanged}"/>
 
-                    <DataGridTextColumn Header="身份" Width="150"  Binding="{Binding Role, UpdateSourceTrigger=PropertyChanged}"/>
+                    <DataGridTextColumn Header="{i18n:Loc Key=Identity}" Width="150"  Binding="{Binding Role, UpdateSourceTrigger=PropertyChanged}"/>
 
                     <DataGridTextColumn Header="RFID" IsReadOnly="True" Width="150"  Binding="{Binding PassStar}"/>
 
                 </DataGrid.Columns>
 
             </DataGrid>
-        </ScrollViewer>
+            </ScrollViewer>
+        </Border>
     </Grid>
 </Page>

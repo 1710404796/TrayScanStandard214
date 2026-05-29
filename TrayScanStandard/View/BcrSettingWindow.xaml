@@ -6,13 +6,15 @@
         xmlns:local="clr-namespace:TrayScanStandard.View"
         xmlns:ui="http://schemas.modernwpf.com/2019"
         xmlns:lang="clr-namespace:TrayScanStandard.Properties"
+        xmlns:i18n="clr-namespace:TrayScanStandard"
         mc:Ignorable="d"         
         WindowStartupLocation="CenterScreen"
         ui:WindowHelper.UseModernWindowStyle="True"
-        Title="相机设置" Height="640" Width="800">
-    <Grid>
-        <StackPanel Margin="10">
-            <TextBlock FontSize="24" Text="相机设置"/>
+        Title="{i18n:Loc Key=CameraSettings}" Height="680" Width="840">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="20">
+        <StackPanel>
+            <TextBlock FontSize="24" FontWeight="SemiBold" Margin="0,0,0,20" Text="{i18n:Loc Key=CameraSettings}"/>
             
             <!-- Camera Type Selection -->
             <StackPanel 
@@ -21,11 +23,11 @@
                 HorizontalAlignment="Center"
                 Orientation="Horizontal">
                 <TextBlock
-                    Width="160"
+                    Width="180"
                     VerticalAlignment="Center"
                     FontSize="20"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                    Text="相机类型">:</TextBlock>
+                    Text="{i18n:Loc Key=CameraType}">:</TextBlock>
                 <ComboBox
                     Name="CameraTypeCombo"
                     Width="250"
@@ -44,11 +46,11 @@
                 HorizontalAlignment="Center"
                 Orientation="Horizontal">
                 <TextBlock
-                    Width="160"
+                    Width="180"
                     VerticalAlignment="Center"
                     FontSize="20"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                    Text="连接方式">:</TextBlock>
+                    Text="{i18n:Loc Key=ConnectionType}">:</TextBlock>
                 <ComboBox
                     Name="ConnectionTypeCombo"
                     Width="250"
@@ -66,11 +68,11 @@
                 HorizontalAlignment="Center"
                 Orientation="Horizontal">
                 <TextBlock
-                    Width="160"
+                    Width="180"
                     VerticalAlignment="Center"
                     FontSize="20"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                    Text="连接值">:</TextBlock>
+                    Text="{i18n:Loc Key=ConnectionValue}">:</TextBlock>
                 <ui:AutoSuggestBox
                     Name="ConnectionValueBox"
                     Width="250">
@@ -83,11 +85,11 @@
                 HorizontalAlignment="Center"
                 Orientation="Horizontal">
                 <TextBlock
-                    Width="160"
+                    Width="180"
                     VerticalAlignment="Center"
                     FontSize="20"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                    Text="曝光:"/>
+                    Text="{i18n:Loc Key=Exposure}"/>
                 <TextBox 
                     Width="250"
                     Height="150"
@@ -103,11 +105,11 @@
                 HorizontalAlignment="Center"
                 Orientation="Horizontal">
                 <TextBlock
-                    Width="160"
+                    Width="180"
                     VerticalAlignment="Center"
                     FontSize="20"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                    Text="备用曝光">:</TextBlock>
+                    Text="{i18n:Loc Key=BackupExposure}">:</TextBlock>
                 <TextBox 
                     Width="250"
                     Height="150"
@@ -118,12 +120,14 @@
             </StackPanel>
             
             <!-- Save Button -->
-            <Button Width="100" 
-                    Margin="0,15,0,0" 
+            <Button Width="120" 
+                    Height="36"
+                    Margin="0,20,0,0" 
                     Click="ButtonBase_OnClick" 
                     HorizontalAlignment="Center"
-                    Content="保存"/>
+                    Content="{i18n:Loc Key=Save}"/>
 
         </StackPanel>
     </Grid>
+    </ScrollViewer>
 </Window>

@@ -565,205 +565,190 @@
     <value>Hamis Cellaszám Tálca Várakozási Idő (s)</value>
   </data>
   <data name="AddUserInformation" xml:space="preserve">
-    <value>Felhasználói Információ Hozzáadása</value>
-  </data>
-	<data name="I currently do not have this permission" xml:space="preserve">
-    <value>Jelenleg nincs ilyen engedélyem</value>
-  </data>
-	<data name="Add" xml:space="preserve">
-    <value>Hozzáadás</value>
-  </data>
-	<data name="ApplyForFakeBatteries" xml:space="preserve">
-    <value>Kérjen hamis akkumulátort</value>
-  </data>
-	<data name="Check" xml:space="preserve">
-    <value>Jelölje be a négyzetet</value>
-  </data>
-	<data name="DisassemblyLog" xml:space="preserve">
-    <value>Lemez szétszerelési napló</value>
-  </data>
-	<data name="DeriveCVS" xml:space="preserve">
-    <value>származikCVS</value>
-  </data>
-	<data name="SaveAndReset" xml:space="preserve">
-    <value>Mentés és alaphelyzetbe állítás</value>
-  </data>
-	<data name="WCSStatus" xml:space="preserve">
-    <value>WCS futási állapot</value>
-  </data>
-	<data name="FakeCoreRule" xml:space="preserve">
-    <value>Hamis alapszabály</value>
-  </data>
-	<data name="OrdinaryPointCoreRule" xml:space="preserve">
-    <value>Általános pontalapszabály</value>
-  </data>
-	<data name="Online" xml:space="preserve">
-    <value>Online</value>
-  </data>
-	<data name="Offline" xml:space="preserve">
-    <value>Offline</value>
-  </data>
-	<data name="ICurrentlyDoNotHavePermissionToAccessThisPage" xml:space="preserve">
-    <value>Jelenleg nincs hozzáférésem ehhez az oldalhoz!</value>
-  </data>
-	<data name="ThereIsNoSuchAddressAvailable" xml:space="preserve">
-    <value>Nem áll rendelkezésre ilyen cím</value>
-  </data>
-	<data name="CellBarcodeAndlocalComparison" xml:space="preserve">
-    <value>Mobil vonalkód és helyi összehasonlítás! </value>
-  </data>
-	<data name="ThisProgramCanOnlyRunOneInstanceAtATime" xml:space="preserve">
-    <value>Ez a program egyszerre csak egy példányt tud futtatni!</value>
-  </data>
-	<data name="GroupTime" xml:space="preserve">
-    <value>Csoportidő</value>
-  </data>
-	<data name="NumberOfBatteries" xml:space="preserve">
-    <value>Az elemek száma</value>
-  </data>
-	<data name="BatteryBarcode" xml:space="preserve">
-    <value>Akkumulátor vonalkódja</value>
-  </data>
-	<data name="ThereisMaterial" xml:space="preserve">
-    <value>Van anyag.</value>
-  </data>
-	<data name="ItemNumber" xml:space="preserve">
-    <value>Tételszám:</value>
-  </data>
-	<data name="NoUserWithTheSpecifiedIDWasFound" xml:space="preserve">
-    <value>Nem található a megadott azonosítóval rendelkező felhasználó</value>
-  </data>
-	<data name="PrepareToObtainTheTray" xml:space="preserve">
-    <value>Készüljön fel a tálca megszerzésére.</value>
-  </data>
-	<data name="ReportTheDisassemblyDiskInterface" xml:space="preserve">
-    <value>Jelentse a lemez szétszerelését</value>
-  </data>
-	<data name="SkipOneGrabAndLeaveItEmpty" xml:space="preserve">
-    <value>Hagyd üresen, hagyd ki!</value>
-  </data>
-	<data name="clampingJaw" xml:space="preserve">
-    <value>Karom:</value>
-  </data>
-	<data name="logOn" xml:space="preserve">
-    <value>Bejelentkezés</value>
-  </data>
-	<data name="UnknownBatteryCellGrade" xml:space="preserve">
-    <value>Ismeretlen akkumulátorcellák minősége</value>
-  </data>
-	<data name="AnErrorOccurredInTheGroupDiskLog" xml:space="preserve">
-    <value>Hiba történt a csoportlemeznaplóban:</value>
-  </data>
-	<data name="InconsistentBarcodeVerificationReturned" xml:space="preserve">
-    <value>Visszaküldött nem megfelelő vonalkód-ellenőrzés!</value>
-  </data>
-	<data name="PleaseCheckTheLogs" xml:space="preserve">
-    <value>Kérem, ellenőrizze a naplókat.</value>
-  </data>
-	<data name="AbnormalStatusOfSchedulingEquipment" xml:space="preserve">
-    <value>Az ütemezési berendezések rendellenes állapota</value>
-  </data>
-	<data name="AttemptToObtainTable" xml:space="preserve">
-    <value>Kísérlet megszerzésére felület</value>
-  </data>
-	<data name="OpcTableNotSet" xml:space="preserve">
-    <value>OpcTable nincs beállítva</value>
-  </data>
-	<data name="PLCTaskServiceNotConnected" xml:space="preserve">
-    <value>PLC TaskService not connected</value>
-  </data>
-	<data name="ReadDB500" xml:space="preserve">
-    <value>DB500 olvasása</value>
-  </data>
-	<data name="OpenReading" xml:space="preserve">
-    <value>Olvasás megnyitása</value>
-  </data>
-	<data name="TheBarcodeScannerDoesNotExist" xml:space="preserve">
-    <value>A vonalkód szkenner nem létezik</value>
-  </data>
-	<data name="AnErrorOccurredWhileProcessingTheRequest" xml:space="preserve">
-    <value>Hiba történt a kérelem feldolgozása során:</value>
-  </data>
-	<data name="TrayNotObtained" xml:space="preserve">
-    <value>Nem nyert tálca</value>
-  </data>
-	<data name="PLCDataVerification" xml:space="preserve">
-    <value>PLC-adatok ellenőrzése</value>
-  </data>
-	<data name="WCSReturnsDataVerification" xml:space="preserve">
-    <value>A WCS visszaadja az adatok ellenőrzését</value>
-  </data>
-	<data name="RequestStatus" xml:space="preserve">
-    <value>A kérelem állapota:</value>
-  </data>
-	<data name="TheUsernameCannotBeEmpty" xml:space="preserve">
-    <value>A felhasználónév nem lehet üres</value>
-  </data>
-	<data name="RFCannotBeEmpty" xml:space="preserve">
-    <value>RF nem lehet üres</value>
-  </data>
-	<data name="AddedSuccessfully" xml:space="preserve">
-    <value>Hozzáadva sikeresen</value>
-  </data>
-	<data name="DeleteSuccessfully" xml:space="preserve">
-    <value>Törlés sikeres</value>
-  </data>
-	<data name="AddRuleName" xml:space="preserve">
-    <value>Szabálynév hozzáadása</value>
-  </data>
-	<data name="ComparedToRegularExpressions" xml:space="preserve">
-    <value>A reguláris kifejezésekhez képest</value>
-  </data>
-	<data name="DoYouReallyHaveToGiveUp" xml:space="preserve">
-    <value>Tényleg feladod?</value>
-  </data>
-	<data name="AbandoningConfirmation" xml:space="preserve">
-    <value>Megerősítés elhagyása</value>
-  </data>
-	<data name="DoYouWantToStartTheManualDiskBindingProcess" xml:space="preserve">
-    <value>El szeretné indítani a kézi lemezkötési folyamatot</value>
-  </data>
-	<data name="GroupConfirmation" xml:space="preserve">
-    <value>Csoport megerősítése</value>
-  </data>
-	<data name="ConfirmToClearThis" xml:space="preserve">
-    <value>Erősítse meg, hogy törölje ezt</value>
-  </data>
-	<data name="DoYouRemember" xml:space="preserve">
-    <value>Emlékszel?</value>
-  </data>
-	<data name="WriteConfirmation" xml:space="preserve">
-    <value>Megerősítés írása</value>
-  </data>
-	<data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
-    <value>Biztos, hogy kényszeríti a vonalkód írását?</value>
-  </data>
-	<data name="PLCMonitoringProblem" xml:space="preserve">
-    <value>PLC monitoring probléma</value>
-  </data>
-	<data name="Error" xml:space="preserve">
-    <value>hiba:</value>
-  </data>
-	<data name="AddUserInformation" xml:space="preserve">
     <value>AddUserInformation</value>
-  </data>
-	<data name="PermissionsSetting" xml:space="preserve">
-    <value>PermissionsSetting</value>
-  </data>
-  <data name="PermissionsSetting" xml:space="preserve">
-    <value>Jogosultságok Beállítása</value>
   </data>
   <data name="I currently do not have this permission" xml:space="preserve">
     <value>Jelenleg nincs ilyen engedélyem</value>
   </data>
-  <data name="LoginFailed" xml:space="preserve">
-    <value>Bejelentkezés sikertelen</value>
+  <data name="Add" xml:space="preserve">
+    <value>Hozzáadás</value>
+  </data>
+  <data name="ApplyForFakeBatteries" xml:space="preserve">
+    <value>Kérjen hamis akkumulátort</value>
+  </data>
+  <data name="Check" xml:space="preserve">
+    <value>Jelölje be a négyzetet</value>
+  </data>
+  <data name="DisassemblyLog" xml:space="preserve">
+    <value>Lemez szétszerelési napló</value>
+  </data>
+  <data name="DeriveCVS" xml:space="preserve">
+    <value>származikCVS</value>
+  </data>
+  <data name="SaveAndReset" xml:space="preserve">
+    <value>Mentés és alaphelyzetbe állítás</value>
+  </data>
+  <data name="WCSStatus" xml:space="preserve">
+    <value>WCS futási állapot</value>
+  </data>
+  <data name="FakeCoreRule" xml:space="preserve">
+    <value>Hamis alapszabály</value>
+  </data>
+  <data name="OrdinaryPointCoreRule" xml:space="preserve">
+    <value>Általános pontalapszabály</value>
   </data>
   <data name="Online" xml:space="preserve">
     <value>Online</value>
   </data>
   <data name="Offline" xml:space="preserve">
     <value>Offline</value>
+  </data>
+  <data name="ICurrentlyDoNotHavePermissionToAccessThisPage" xml:space="preserve">
+    <value>Jelenleg nincs hozzáférésem ehhez az oldalhoz!</value>
+  </data>
+  <data name="ThereIsNoSuchAddressAvailable" xml:space="preserve">
+    <value>Nem áll rendelkezésre ilyen cím</value>
+  </data>
+  <data name="CellBarcodeAndlocalComparison" xml:space="preserve">
+    <value>Mobil vonalkód és helyi összehasonlítás! </value>
+  </data>
+  <data name="ThisProgramCanOnlyRunOneInstanceAtATime" xml:space="preserve">
+    <value>Ez a program egyszerre csak egy példányt tud futtatni!</value>
+  </data>
+  <data name="GroupTime" xml:space="preserve">
+    <value>Csoportidő</value>
+  </data>
+  <data name="NumberOfBatteries" xml:space="preserve">
+    <value>Az elemek száma</value>
+  </data>
+  <data name="BatteryBarcode" xml:space="preserve">
+    <value>Akkumulátor vonalkódja</value>
+  </data>
+  <data name="ThereisMaterial" xml:space="preserve">
+    <value>Van anyag.</value>
+  </data>
+  <data name="ItemNumber" xml:space="preserve">
+    <value>Tételszám:</value>
+  </data>
+  <data name="NoUserWithTheSpecifiedIDWasFound" xml:space="preserve">
+    <value>Nem található a megadott azonosítóval rendelkező felhasználó</value>
+  </data>
+  <data name="PrepareToObtainTheTray" xml:space="preserve">
+    <value>Készüljön fel a tálca megszerzésére.</value>
+  </data>
+  <data name="ReportTheDisassemblyDiskInterface" xml:space="preserve">
+    <value>Jelentse a lemez szétszerelését</value>
+  </data>
+  <data name="SkipOneGrabAndLeaveItEmpty" xml:space="preserve">
+    <value>Hagyd üresen, hagyd ki!</value>
+  </data>
+  <data name="clampingJaw" xml:space="preserve">
+    <value>Karom:</value>
+  </data>
+  <data name="logOn" xml:space="preserve">
+    <value>Bejelentkezés</value>
+  </data>
+  <data name="UnknownBatteryCellGrade" xml:space="preserve">
+    <value>Ismeretlen akkumulátorcellák minősége</value>
+  </data>
+  <data name="AnErrorOccurredInTheGroupDiskLog" xml:space="preserve">
+    <value>Hiba történt a csoportlemeznaplóban:</value>
+  </data>
+  <data name="InconsistentBarcodeVerificationReturned" xml:space="preserve">
+    <value>Visszaküldött nem megfelelő vonalkód-ellenőrzés!</value>
+  </data>
+  <data name="PleaseCheckTheLogs" xml:space="preserve">
+    <value>Kérem, ellenőrizze a naplókat.</value>
+  </data>
+  <data name="AbnormalStatusOfSchedulingEquipment" xml:space="preserve">
+    <value>Az ütemezési berendezések rendellenes állapota</value>
+  </data>
+  <data name="AttemptToObtainTable" xml:space="preserve">
+    <value>Kísérlet megszerzésére felület</value>
+  </data>
+  <data name="OpcTableNotSet" xml:space="preserve">
+    <value>OpcTable nincs beállítva</value>
+  </data>
+  <data name="PLCTaskServiceNotConnected" xml:space="preserve">
+    <value>PLC TaskService not connected</value>
+  </data>
+  <data name="ReadDB500" xml:space="preserve">
+    <value>DB500 olvasása</value>
+  </data>
+  <data name="OpenReading" xml:space="preserve">
+    <value>Olvasás megnyitása</value>
+  </data>
+  <data name="TheBarcodeScannerDoesNotExist" xml:space="preserve">
+    <value>A vonalkód szkenner nem létezik</value>
+  </data>
+  <data name="AnErrorOccurredWhileProcessingTheRequest" xml:space="preserve">
+    <value>Hiba történt a kérelem feldolgozása során:</value>
+  </data>
+  <data name="TrayNotObtained" xml:space="preserve">
+    <value>Nem nyert tálca</value>
+  </data>
+  <data name="PLCDataVerification" xml:space="preserve">
+    <value>PLC-adatok ellenőrzése</value>
+  </data>
+  <data name="WCSReturnsDataVerification" xml:space="preserve">
+    <value>A WCS visszaadja az adatok ellenőrzését</value>
+  </data>
+  <data name="RequestStatus" xml:space="preserve">
+    <value>A kérelem állapota:</value>
+  </data>
+  <data name="TheUsernameCannotBeEmpty" xml:space="preserve">
+    <value>A felhasználónév nem lehet üres</value>
+  </data>
+  <data name="RFCannotBeEmpty" xml:space="preserve">
+    <value>RF nem lehet üres</value>
+  </data>
+  <data name="AddedSuccessfully" xml:space="preserve">
+    <value>Hozzáadva sikeresen</value>
+  </data>
+  <data name="DeleteSuccessfully" xml:space="preserve">
+    <value>Törlés sikeres</value>
+  </data>
+  <data name="AddRuleName" xml:space="preserve">
+    <value>Szabálynév hozzáadása</value>
+  </data>
+  <data name="ComparedToRegularExpressions" xml:space="preserve">
+    <value>A reguláris kifejezésekhez képest</value>
+  </data>
+  <data name="DoYouReallyHaveToGiveUp" xml:space="preserve">
+    <value>Tényleg feladod?</value>
+  </data>
+  <data name="AbandoningConfirmation" xml:space="preserve">
+    <value>Megerősítés elhagyása</value>
+  </data>
+  <data name="DoYouWantToStartTheManualDiskBindingProcess" xml:space="preserve">
+    <value>El szeretné indítani a kézi lemezkötési folyamatot</value>
+  </data>
+  <data name="GroupConfirmation" xml:space="preserve">
+    <value>Csoport megerősítése</value>
+  </data>
+  <data name="ConfirmToClearThis" xml:space="preserve">
+    <value>Erősítse meg, hogy törölje ezt</value>
+  </data>
+  <data name="DoYouRemember" xml:space="preserve">
+    <value>Emlékszel?</value>
+  </data>
+  <data name="WriteConfirmation" xml:space="preserve">
+    <value>Megerősítés írása</value>
+  </data>
+  <data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
+    <value>Biztos, hogy kényszeríti a vonalkód írását?</value>
+  </data>
+  <data name="PLCMonitoringProblem" xml:space="preserve">
+    <value>PLC monitoring probléma</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>hiba:</value>
+  </data>
+  <data name="PermissionsSetting" xml:space="preserve">
+    <value>Jogosultságok Beállítása</value>
+  </data>
+  <data name="LoginFailed" xml:space="preserve">
+    <value>Bejelentkezés sikertelen</value>
   </data>
   <data name="ScannerInterface" xml:space="preserve">
     <value>Szkennerfelület</value>
@@ -878,24 +863,6 @@
   </data>
   <data name="AbandoningDetermination" xml:space="preserve">
     <value>Megerősítés elhagyása</value>
-  </data>
-  <data name="TheUsernameCannotBeEmpty" xml:space="preserve">
-    <value>A felhasználónév nem lehet üres</value>
-  </data>
-  <data name="RFCannotBeEmpty" xml:space="preserve">
-    <value>RF nem lehet üres</value>
-  </data>
-  <data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
-    <value>Biztos, hogy kényszeríti a vonalkód írását?</value>
-  </data>
-  <data name="WriteConfirmation" xml:space="preserve">
-    <value>Megerősítés írása</value>
-  </data>
-  <data name="ConfirmToClearThis" xml:space="preserve">
-    <value>Erősítse meg, hogy törölje ezt</value>
-  </data>
-  <data name="DoYouRemember" xml:space="preserve">
-    <value>Emlékszel?</value>
   </data>
   <data name="PleaseSelectTheTrayToDelete" xml:space="preserve">
     <value>Válassza ki a törölni kívánt tálcát</value>

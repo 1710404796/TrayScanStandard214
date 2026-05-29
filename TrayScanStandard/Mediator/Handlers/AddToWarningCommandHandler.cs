@@ -24,12 +24,12 @@ namespace TrayScanStandard.Mediator.Handlers
                 var rows = await context.SaveChangesAsync();
                 if (rows == 0)
                 {
-                    logger.LogWarning("写入报警日志失败");
+                logger.LogWarning(Loc.Get("LogWriteWarningFailed"));
                 }
             }
             catch (Exception ex)
             {
-                logger.LogError("写入报警发生错误 ex: {ex}", ex.Message);
+            logger.LogError(Loc.Get("LogWriteWarningError"), ex.Message);
             }
 
         }

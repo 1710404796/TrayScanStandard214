@@ -6,145 +6,164 @@
       xmlns:local="clr-namespace:TrayScanStandard.View"
       mc:Ignorable="d" 
       xmlns:lang="clr-namespace:TrayScanStandard.Properties"
+      xmlns:i18n="clr-namespace:TrayScanStandard"
       d:DesignHeight="450" d:DesignWidth="800"
       d:DataContext="{d:DesignInstance Type=local:SettingView}"
-      Title="程序参数设定">
-    <ScrollViewer>
+      Title="{i18n:Loc Key=ParameterSettings}">
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Disabled">
 
-        <Grid Margin="0,50,0,0">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="50"></ColumnDefinition>
-                <ColumnDefinition></ColumnDefinition>
-                <ColumnDefinition></ColumnDefinition>
-                <ColumnDefinition></ColumnDefinition>
-            </Grid.ColumnDefinitions>
+        <StackPanel Margin="28">
+            <TextBlock Text="{i18n:Loc Key=ParameterSettings}"
+                       FontSize="24"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,20"
+                       Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"/>
 
-            <StackPanel Grid.Column="1">
+            <UniformGrid Columns="3">
+                <Border Margin="0,0,16,16"
+                        Padding="18"
+                        CornerRadius="10"
+                        Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+                    <StackPanel>
 
-                <TextBlock FontSize="15"
+                        <TextBlock FontSize="15"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
                     Margin="0,15,0,0">
-                    WCSIP：端口
-                </TextBlock>
-                <TextBox 
+                    <Run Text="{i18n:Loc Key=WcsIpPort}" />
+                        </TextBlock>
+                        <TextBox 
                     Width="200" 
                     Margin="0,10,0,0" 
                     HorizontalAlignment="Left"
                     Text="{Binding ViewModel.WcsIpPort, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
 
-                <TextBlock FontSize="15"
+                        <TextBlock FontSize="15"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
                     Margin="0,15,0,0">
-                    物流线PLCIP地址
-                </TextBlock>
-                <TextBox 
+                    <Run Text="{i18n:Loc Key=PlcIpAddressLine}" />
+                        </TextBlock>
+                        <TextBox 
                     Width="200" 
                     Margin="0,10,0,0" 
                     HorizontalAlignment="Left"
                     Text="{Binding ViewModel.Saves.PLCIP, Mode=TwoWay}"/>
 
-                <TextBlock 
+                        <TextBlock 
                     FontSize="15"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
                     Margin="0,15,0,0">
-                    相机个数
-                </TextBlock>
-                <TextBox 
+                    <Run Text="{i18n:Loc Key=CameraCountLabel}" />
+                        </TextBlock>
+                        <TextBox 
                     Width="200" 
                     Margin="0,10,0,0" 
                     HorizontalAlignment="Left"
                     Text="{Binding ViewModel.Saves.CameraCount, Mode=TwoWay}"/>
 
-                <Button 
+                        <Button 
                     IsEnabled="{Binding ViewModel.CanEditing}"
                     x:Name="SaveButton" 
-                    Width="100"
-                    Margin="0,20,0,0"
-                    Click="SaveButton_Click">保存设定</Button>
+                    Width="120"
+                    Height="36"
+                    Margin="0,24,0,0"
+                    Click="SaveButton_Click"
+                    Content="{i18n:Loc Key=SaveSettings}" />
 
-            </StackPanel>
+                    </StackPanel>
+                </Border>
 
-            <StackPanel Grid.Column="2">
+                <Border Margin="0,0,16,16"
+                        Padding="18"
+                        CornerRadius="10"
+                        Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+                    <StackPanel>
 
-                <TextBlock
+                        <TextBlock
                     FontSize="15"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
                     Margin="0,15,0,0">
-                    系统编号
-                </TextBlock>
-                <TextBox
+                    <Run Text="{i18n:Loc Key=SystemCodeLabel}" />
+                        </TextBlock>
+                        <TextBox
                     Width="200"
                     Margin="0,10,0,0"
                     HorizontalAlignment="Left"
                     Text="{Binding ViewModel.Saves.SystemCode,Mode=TwoWay}"/>
 
-                <TextBlock
+                        <TextBlock
                     FontSize="15"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
                     Margin="0,15,0,0">
-                    库位号    
-                </TextBlock>
-                <TextBox
+                    <Run Text="{i18n:Loc Key=HouseCodeLabel}" />
+                        </TextBlock>
+                        <TextBox
                     Width="200"
                     Margin="0,10,0,0"
                     HorizontalAlignment="Left"
                     Text="{Binding ViewModel.Saves.HouseCode,Mode=TwoWay}"/>
 
-                <TextBlock
+                        <TextBlock
                     FontSize="15"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
                     Margin="0,15,0,0">
-                    设备号
-                </TextBlock>
-                <TextBox
+                    <Run Text="{i18n:Loc Key=DeviceCodeLabel}" />
+                        </TextBlock>
+                        <TextBox
                     Width="200"
                     Margin="0,10,0,0"
                     HorizontalAlignment="Left"
-                    Text="{Binding ViewModel.Saves.DeviceCode,Mode=TwoWay}"/>        
+                    Text="{Binding ViewModel.Saves.DeviceCode,Mode=TwoWay}"/>
 
-            </StackPanel>
+                    </StackPanel>
+                </Border>
 
-            <StackPanel Grid.Column="3">
+                <Border Margin="0,0,0,16"
+                        Padding="18"
+                        CornerRadius="10"
+                        Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+                    <StackPanel>
 
-                <TextBlock 
+                        <TextBlock 
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
                     Margin="0,10,0,0" 
-                    FontSize="15">日志清理时间(天)</TextBlock>
-                <TextBox  
+                    FontSize="15"
+                    Text="{i18n:Loc Key=LogCleanupTimeDays}" />
+                        <TextBox  
                     Margin="0,10,0,0" 
                     Width="200"
                     HorizontalAlignment="Left"
                     Text="{Binding ViewModel.Saves.LogDeleteDay}"/>
 
-                <Button 
+                        <Button 
                     Width="100" 
                     Margin="0,10,0,0"  
-                    Click="SetPower_Click">权限设置</Button>
+                    Click="SetPower_Click"
+                    Content="{i18n:Loc Key=PermissionsSetting}" />
 
-                <!--<Button 
+                        <!--<Button 
                     Width="100" 
                     Margin="0,10,0,0"  
                     Click="StationSetting_Click">工位配置</Button>-->
 
-                <CheckBox 
+                        <CheckBox 
                     Margin="0,10,0,0" 
-                    IsChecked="{Binding ViewModel.Saves.CameraEnable}">
-                    相机是否启用
-                </CheckBox>
+                    IsChecked="{Binding ViewModel.Saves.CameraEnable}"
+                    Content="{i18n:Loc Key=CameraEnableLabel}" />
 
-                <CheckBox 
+                        <CheckBox 
                     Margin="0,10,0,0" 
-                    IsChecked="{Binding ViewModel.Saves.IsAlgoEnable}">
-                    算法是否启用
-                </CheckBox>
+                    IsChecked="{Binding ViewModel.Saves.IsAlgoEnable}"
+                    Content="{i18n:Loc Key=AlgoEnableLabel}" />
 
-                <CheckBox 
+                        <CheckBox 
                     Margin="0,10,0,0" 
-                    IsChecked="{Binding ViewModel.IsBackGround}">
-                    是否有背景
-                </CheckBox>
+                    IsChecked="{Binding ViewModel.IsBackGround}"
+                    Content="{i18n:Loc Key=BackgroundEnableLabel}" />
 
-            </StackPanel>
-        </Grid>
+                    </StackPanel>
+                </Border>
+            </UniformGrid>
+        </StackPanel>
     </ScrollViewer>
 </Page>

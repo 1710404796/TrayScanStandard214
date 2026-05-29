@@ -176,7 +176,7 @@ namespace TrayScanStandard.View
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"有不合法数值，修改失败! 错误信息: {ex.Message}");
+                MessageBox.Show(Loc.Format("InvalidValueSaveFailed", ex.Message));
             }
         }
 

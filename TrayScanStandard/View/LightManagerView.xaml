@@ -5,12 +5,13 @@
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
       xmlns:local="clr-namespace:TrayScanStandard.View"
       xmlns:vm="clr-namespace:TrayScanStandard.ViewModel"
+      xmlns:i18n="clr-namespace:TrayScanStandard"
       mc:Ignorable="d"
       d:DataContext="{d:DesignInstance Type=local:LightManagerView}"
       d:DesignHeight="550" d:DesignWidth="800"
-      Title="光源管理器">
+      Title="{i18n:Loc Key=LightManagerTitle}">
 
-    <Grid Margin="15">
+    <Grid Margin="20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="*"/>
@@ -19,11 +20,14 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
         <!-- 标题 -->
-        <Border Grid.Row="0" Background="{DynamicResource SystemControlBackgroundAltHighBrush}" CornerRadius="5" Padding="10">
-            <TextBlock Text="光源管理配置" FontSize="20" FontWeight="Bold" Foreground="{DynamicResource SystemControlForegroundBaseHighBrush}"/>
-        </Border>
+        <TextBlock Grid.Row="0"
+                   Text="{i18n:Loc Key=LightManagerConfig}"
+                   FontSize="24"
+                   FontWeight="SemiBold"
+                   Margin="0,0,0,16"
+                   Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"/>
         <!-- 表格 -->
-        <Border Grid.Row="1" BorderBrush="{DynamicResource SystemControlForegroundBaseMediumBrush}" BorderThickness="1" Margin="0,15,0,0" CornerRadius="3">
+        <Border Grid.Row="1" BorderBrush="{DynamicResource SystemControlForegroundBaseMediumBrush}" BorderThickness="1" Margin="0,0,0,0" CornerRadius="10" Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
             <DataGrid ItemsSource="{Binding ViewModel.LightInfos}"
                     SelectedItem="{Binding ViewModel.SelectedLightInfo}"
                     AutoGenerateColumns="False" 
@@ -46,8 +50,8 @@
                     </Style>
                 </DataGrid.Resources>
                 <DataGrid.Columns>
-                    <DataGridTextColumn Header="COM 端口" Binding="{Binding Com}" Width="*"/>
-                    <DataGridTextColumn Header="光源值 (逗号分隔)" Binding="{Binding ValuesString}" Width="2*"/>
+                    <DataGridTextColumn Header="{i18n:Loc Key=ComPort}" Binding="{Binding Com}" Width="*"/>
+                    <DataGridTextColumn Header="{i18n:Loc Key=LightValuesCommaSeparated}" Binding="{Binding ValuesString}" Width="2*"/>
                 </DataGrid.Columns>
             </DataGrid>
         </Border>
@@ -67,14 +71,14 @@
             </TextBlock.Visibility>
         </TextBlock>
         <!-- 操作区域统一布局 - 使用统一的界面风格和对齐方式 -->
-        <Grid Grid.Row="3" Margin="0,10,0,0">
+        <Grid Grid.Row="3" Margin="0,16,0,0">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
 
             <!-- 添加光源区域 -->
-            <GroupBox Grid.Column="0" Header="添加新光源" Margin="0,0,5,0" Padding="12">
+            <GroupBox Grid.Column="0" Header="{i18n:Loc Key=AddNewLight}" Margin="0,0,5,0" Padding="12">
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="Auto"/>
@@ -87,14 +91,14 @@
                     </Grid.RowDefinitions>
                     <!-- 光源选择 -->
                     <TextBlock Grid.Row="0" Grid.Column="0"
-                               Text="光源选择:" 
+                               Text="{i18n:Loc Key=LightSelection}" 
                                VerticalAlignment="Center" 
                                Margin="0,0,10,0"
                                HorizontalAlignment="Left"/>
 
                     <!-- COM 端口选择 -->
                     <TextBlock Grid.Row="0" Grid.Column="1" 
-                               Text="COM 端口:" 
+                               Text="{i18n:Loc Key=ComPort}" 
                                VerticalAlignment="Center" 
                                Margin="130,0,10,0"
                                HorizontalAlignment="Left"/>
@@ -118,7 +122,7 @@
                                   Padding="5,5" 
                                   Margin="200,0,5,0"/>
                         <Button Grid.Column="1" 
-                                Content="刷新" 
+                                Content="{i18n:Loc Key=RefreshButton}" 
                                 Command="{Binding ViewModel.RefreshAvailableComPortsCommand}"
                                 Padding="10,5" 
                                 Background="{DynamicResource SystemControlBackgroundChromeMediumBrush}" 
@@ -134,7 +138,7 @@
 
                     <!-- 光源值输入 -->
                     <TextBlock Grid.Row="1" Grid.Column="0" 
-                               Text="光源值:" 
+                               Text="{i18n:Loc Key=LightValue}" 
                                VerticalAlignment="Center" 
                                Margin="0,0,10,0"
                                HorizontalAlignment="Right"/>
@@ -145,7 +149,7 @@
 
                     <!-- 帮助提示 -->
                     <TextBlock Grid.Row="1" Grid.Column="1"
-                               Text="使用逗号分隔多个值 (例如: 100,120,150)" 
+                               Text="{i18n:Loc Key=CommaSeparatedHint}" 
                                Foreground="{DynamicResource SystemControlPageTextBaseMediumBrush}"
                                FontSize="11" 
                                VerticalAlignment="Bottom" 
@@ -155,7 +159,7 @@
 
                     <!-- 添加按钮 -->
                     <Button Grid.Row="2" Grid.Column="1" 
-                            Content="添加光源" 
+                            Content="{i18n:Loc Key=AddLight}" 
                             Command="{Binding ViewModel.AddLightCommand}" 
                             Padding="15,8" 
                             Background="{DynamicResource SystemControlHighlightAccentBrush}" 
@@ -172,7 +176,7 @@
             </GroupBox>
 
             <!-- 编辑光源区域 -->
-            <GroupBox Grid.Column="1" Header="编辑选中光源" Margin="5,0,0,0" Padding="12">
+            <GroupBox Grid.Column="1" Header="{i18n:Loc Key=EditSelectedLight}" Margin="5,0,0,0" Padding="12">
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="Auto"/>
@@ -186,7 +190,7 @@
 
                     <!-- COM 端口编辑 -->
                     <TextBlock Grid.Row="0" Grid.Column="0" 
-                               Text="COM 端口:" 
+                               Text="{i18n:Loc Key=ComPort}" 
                                VerticalAlignment="Center" 
                                Margin="0,0,10,0"
                                HorizontalAlignment="Right"/>
@@ -204,7 +208,7 @@
                                   Padding="5,5" 
                                   Margin="0,0,5,0"/>
                         <Button Grid.Column="1" 
-                                Content="刷新" 
+                                Content="{i18n:Loc Key=RefreshButton}" 
                                 Command="{Binding ViewModel.RefreshAvailableComPortsCommand}"
                                 Padding="10,5" 
                                 Background="{DynamicResource SystemControlBackgroundChromeMediumBrush}" 
@@ -220,7 +224,7 @@
 
                     <!-- 光源值编辑 -->
                     <TextBlock Grid.Row="1" Grid.Column="0" 
-                               Text="光源值:" 
+                               Text="{i18n:Loc Key=LightValue}" 
                                VerticalAlignment="Center" 
                                Margin="0,0,10,0"
                                HorizontalAlignment="Right"/>
@@ -231,7 +235,7 @@
 
                     <!-- 帮助提示 -->
                     <TextBlock Grid.Row="1" Grid.Column="1"
-                               Text="使用逗号分隔多个值 (例如: 100,120,150)" 
+                               Text="{i18n:Loc Key=CommaSeparatedHint}" 
                                Foreground="{DynamicResource SystemControlPageTextBaseMediumBrush}"
                                FontSize="11" 
                                VerticalAlignment="Bottom" 
@@ -243,7 +247,7 @@
                     <StackPanel Grid.Row="2" Grid.Column="1" 
                                 Orientation="Horizontal" 
                                 HorizontalAlignment="Right">
-                        <Button Content="保存修改" 
+                        <Button Content="{i18n:Loc Key=SaveChangesButton}" 
                                 Command="{Binding ViewModel.EditLightCommand}" 
                                 Padding="15,8" 
                                 Background="{DynamicResource SystemControlHighlightAccentBrush}" 
@@ -257,7 +261,7 @@
                             </Button.Resources>
                         </Button>
 
-                        <Button Content="删除光源" 
+                        <Button Content="{i18n:Loc Key=DeleteLight}" 
                                 Command="{Binding ViewModel.DeleteLightCommand}" 
                                 Padding="15,8" 
                                 Background="{DynamicResource SystemControlErrorTextForegroundBrush}" 

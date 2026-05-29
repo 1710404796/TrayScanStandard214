@@ -73,12 +73,12 @@ namespace TrayScanStandard.View
                 result.Match(
                     success =>
                     {
-                        MessageBox.Show($"重连{cameraIdx}成功");
+                        MessageBox.Show(Loc.Format("ReconnectCameraSuccess", cameraIdx));
                         return 0;
                     },
                     failure =>
                     {
-                        MessageBox.Show($"重连{cameraIdx}失败: {failure}");
+                        MessageBox.Show(Loc.Format("ReconnectCameraFailure", cameraIdx, failure));
                         return 0;
                     });
             }

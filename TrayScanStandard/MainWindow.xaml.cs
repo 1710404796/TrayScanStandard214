@@ -62,6 +62,8 @@ namespace TrayScanStandard
                 default:
                     break;
             }
+
+            Loc.Refresh();
         }
 
         //public static void NageTo<T>() where T : FrameworkElement
@@ -87,7 +89,7 @@ namespace TrayScanStandard
                 }
                 else
                 {
-                    MessageBox.Show("当前没有权限访问此页面!");
+                    MessageBox.Show(Loc.Get("ICurrentlyDoNotHavePermissionToAccessThisPage"));
                     return;
                 }
             }
@@ -111,7 +113,7 @@ namespace TrayScanStandard
                 }
                 else
                 {
-                    MessageBox.Show("当前没有权限访问此页面!");
+                    MessageBox.Show(Loc.Get("ICurrentlyDoNotHavePermissionToAccessThisPage"));
                     return;
                 }
             }
@@ -160,28 +162,9 @@ namespace TrayScanStandard
             {
                 return;
             }
-
-
-
             MainStorage.Saves.Lang = SelectLangBox.SelectedIndex;
             MainStorage.SaveManager.Save();
-
-            switch (SelectLangBox.SelectedIndex)
-            {
-                case 0:
-                    Properties.Resources.Culture = new System.Globalization.CultureInfo("zh-CN");
-                    break;
-                case 1:
-                    Properties.Resources.Culture = new System.Globalization.CultureInfo("en-US");
-                    break;
-                case 2:
-                    Properties.Resources.Culture = new System.Globalization.CultureInfo("hu");
-                    break;
-                default:
-                    break;
-            }
-
-            MessageBox.Show(Properties.Resources.PleaseRestartTheSoftwareForTheChangesToTakeEffect, Properties.Resources.Prompt, MessageBoxButton.OK, MessageBoxImage.Information);
+            ChangeLanguage();
 
         }
 
@@ -195,7 +178,7 @@ namespace TrayScanStandard
             App.GetService<CacheService>().Cancel();
 
             var mediator = App.GetService<IMediator>();
-            var cc = MessageBox.Show("确定要关闭吗", "关闭确认", MessageBoxButton.OKCancel);
+            var cc = MessageBox.Show(Loc.Get("ExitConfirmation"), Loc.Get("ExitConfirmationTitle"), MessageBoxButton.OKCancel);
             if (cc == MessageBoxResult.Cancel)
             {
                 e.Cancel = true;
@@ -209,7 +192,7 @@ namespace TrayScanStandard
             else
             {
                 e.Cancel = true;
-                MessageBox.Show("您当前没有权限关闭软件");
+                MessageBox.Show(Loc.Get("NoPermissionCloseSoftware"));
             }
         }
 

@@ -4,36 +4,48 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
       xmlns:local="clr-namespace:TrayScanStandard.View"
+      xmlns:i18n="clr-namespace:TrayScanStandard"
       d:DataContext="{d:DesignInstance Type=local:BatteryManager}"
       mc:Ignorable="d"
       Title="BatteryManager" >
-    <Grid>
+    <Grid Margin="20">
 
         <Grid.RowDefinitions>
-            <RowDefinition Height="50"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
             <RowDefinition></RowDefinition>
         </Grid.RowDefinitions>
 
-        <StackPanel Orientation="Horizontal" Margin="5">
+        <StackPanel Orientation="Vertical">
+            <TextBlock Text="{i18n:Loc Key=ManagementOfBatteryCellTypes}"
+                       FontSize="24"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,16"
+                       Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"/>
 
-            <Button Content="添加电池" Command="{Binding ViewModel.AddPalletCommand}"/>
+            <WrapPanel>
+                <Button MinWidth="120" Height="34" Margin="0,0,12,12" Content="{i18n:Loc Key=AddBattery}" Command="{Binding ViewModel.AddPalletCommand}"/>
 
-            <Button Content="删除电池" Command="{Binding ViewModel.DeletePalletCommand}"/>
+                <Button MinWidth="120" Height="34" Margin="0,0,12,12" Content="{i18n:Loc Key=RemoveBattery}" Command="{Binding ViewModel.DeletePalletCommand}"/>
 
-            <Button Content="保存电池" Command="{Binding ViewModel.SavePalletCommand}"/>
+                <Button MinWidth="120" Height="34" Margin="0,0,20,12" Content="{i18n:Loc Key=SaveBattery}" Command="{Binding ViewModel.SavePalletCommand}"/>
 
-            <TextBlock
-                VerticalAlignment="Center"
-                FontSize="15"
-                Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                Width="100"
-                Margin="10,0,0,0"
-                >产品型号过滤:</TextBlock>
+                <TextBlock
+                    VerticalAlignment="Center"
+                    FontSize="15"
+                    Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
+                    Margin="0,4,8,0"
+                    Text="{i18n:Loc Key=ProductModelFilter}"></TextBlock>
 
-            <TextBox Width="100" Height="30" TextChanged="TextBoxBase_OnTextChanged"/>
+                <TextBox Width="180" Height="30" TextChanged="TextBoxBase_OnTextChanged"/>
+            </WrapPanel>
         </StackPanel>
         
-        <DataGrid Grid.Row="1" 
+        <Border Grid.Row="1"
+                Margin="0,16,0,0"
+                Padding="12"
+                CornerRadius="10"
+                Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+            <DataGrid 
                   CanUserAddRows="False"
                   AutoGenerateColumns="False"
                   RowEditEnding="DataGrid_RowEditEnding"
@@ -43,11 +55,11 @@
 
             <DataGrid.Columns>
 
-                <DataGridTextColumn Header="电池类型" Binding="{Binding TypeName}"/>
+                <DataGridTextColumn Header="{i18n:Loc Key=BatteryType}" Binding="{Binding TypeName}"/>
 
-                <DataGridTextColumn IsReadOnly="False" Header="通道数量" Binding="{Binding  Count}"/>
+                <DataGridTextColumn IsReadOnly="False" Header="{i18n:Loc Key=ChannelCount}" Binding="{Binding  Count}"/>
 
-                <DataGridTextColumn IsReadOnly="False" Header="托盘列数" Binding="{Binding  Column}"/>
+                <DataGridTextColumn IsReadOnly="False" Header="{i18n:Loc Key=TrayColumnCount}" Binding="{Binding  Column}"/>
 
                 <!--<DataGridTemplateColumn Header="算法参数">
                     <DataGridTemplateColumn.CellTemplate>
@@ -63,6 +75,7 @@
                 
             </DataGrid.Columns>
             
-        </DataGrid>
+            </DataGrid>
+        </Border>
     </Grid>
 </Page>

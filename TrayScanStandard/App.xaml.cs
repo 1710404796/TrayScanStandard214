@@ -64,7 +64,7 @@ namespace TrayScanStandard
 
             if (myProcess.Length > 1)
             {
-                MessageBox.Show("本程序一次只能运行一个实例！", "提示");
+                MessageBox.Show(Loc.Get("ThisProgramCanOnlyRunOneInstanceAtATime"), Loc.Get("Prompt"));
                 Application.Current.Shutdown();
                 return;
             }

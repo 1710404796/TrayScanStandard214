@@ -5,17 +5,18 @@
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:TrayScanStandard.View"
       xmlns:lang="clr-namespace:TrayScanStandard.Properties"
+      xmlns:i18n="clr-namespace:TrayScanStandard"
       mc:Ignorable="d" 
       Loaded="Page_Loaded"
       Unloaded="Page_Unloaded"
       d:DesignHeight="450" d:DesignWidth="800"
       Title="AllBcrListView">
 
-    <Grid>
+    <Grid Margin="20">
 
         <Grid.RowDefinitions>
-            <RowDefinition Height="40px"/>
-            <RowDefinition Height="40px"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
             <RowDefinition/>
         </Grid.RowDefinitions>
 
@@ -26,10 +27,11 @@
 
             <TextBlock 
                    FontSize="24"
+                   FontWeight="SemiBold"
                    Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                   Text="相机界面"/>
+                   Text="{i18n:Loc Key=CameraView}"/>
 
-            <Button Width="150" Margin="15,0,0,0" x:Name="AllCapture" Click="AllCapture_Click" Content="全部拍摄"/>
+            <Button Width="150" Height="34" Margin="15,0,0,0" x:Name="AllCapture" Click="AllCapture_Click" Content="{i18n:Loc Key=CaptureAll}"/>
 
             <!--<Button Width="150" Margin="15,0,0,0" x:Name="ManualStart" Click="ManualStart_Click" Content="{x:Static lang:Resources.ManuallyStartDetection}"></Button>
             <Button Width="150" Margin="15,0,0,0" x:Name="ManualStop" Click="ManualStop_Click" Content="{x:Static lang:Resources.ManualShutdownDetection}"></Button>
@@ -41,19 +43,25 @@
 
         </StackPanel>
 
-        <StackPanel Orientation="Horizontal" Grid.Row="1">
+        <StackPanel Orientation="Horizontal" Grid.Row="1" Margin="0,14,0,0">
 
-            <Button  x:Name="Clear" Click="Clear_Click" Content="清除调试数据"/>
+            <Button x:Name="Clear" Width="150" Height="34" Click="Clear_Click" Content="{i18n:Loc Key=ClearDebugData}"/>
 
-            <TextBlock VerticalAlignment="Center" Margin="10,0,0,0" x:Name="Ratio" FontSize="24"/>
+            <TextBlock VerticalAlignment="Center" Margin="14,0,0,0" x:Name="Ratio" FontSize="18" FontWeight="SemiBold"/>
 
         </StackPanel>        
         
-        <ScrollViewer Grid.Row="2">
+        <Border Grid.Row="2"
+                Margin="0,16,0,0"
+                Padding="12"
+                CornerRadius="10"
+                Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+            <ScrollViewer>
 
             <Canvas x:Name="BcrPanel" Background="Transparent"/>
 
-        </ScrollViewer>
+            </ScrollViewer>
+        </Border>
 
     </Grid>
 </Page>

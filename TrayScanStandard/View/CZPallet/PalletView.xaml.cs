@@ -139,7 +139,7 @@ namespace TrayScanStandard.View.CZPallet
             }
             else
             {
-                _logger.LogError("试图显示null托盘");
+                _logger.LogError(Loc.Get("LogAttemptToDisplayNullTray"));
             }
         }
 

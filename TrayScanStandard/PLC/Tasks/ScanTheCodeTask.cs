@@ -33,14 +33,14 @@ namespace TrayScanStandard.PLC.Tasks
         {
             if (MainStorage.SelectBattery == null)
             {
-                Logger?.LogError("扫码任务失败: 未选择电池配方");
+            Logger?.LogError(Loc.Get("LogScanTaskNoBatteryRecipe"));
                 return false;
             }
 
             var detectResult = await Context.Mediator.Send(new DetectCCDCommand(MainStorage.SelectBattery), CTS.Token);
             if (detectResult.IsLeft)
             {
-                detectResult.IfLeft(err => Logger?.LogError($"扫码任务失败: {err}"));
+            detectResult.IfLeft(err => Logger?.LogError(Loc.Get("LogScanTaskFailed"), err));
                 return false;
             }
 
@@ -67,14 +67,14 @@ namespace TrayScanStandard.PLC.Tasks
             var url = BuildBatteryCheckUrl();
             if (string.IsNullOrWhiteSpace(url))
             {
-                Logger?.LogError("扫码任务失败: 无法根据WCS IP/端口生成BatteryCheck地址");
+            Logger?.LogError(Loc.Get("LogBuildBatteryCheckUrlFailed"));
                 return false;
             }
 
             try
             {
                 var requestJson = JsonSerializer.Serialize(request, JsonOptions);
-                Logger?.LogInformation($"调用WCS BatteryCheck, Url={url}, Request={requestJson}");
+            Logger?.LogInformation(Loc.Get("LogCallWcsBatteryCheck"), url, requestJson);
 
                 using var content = new StringContent(requestJson, Encoding.UTF8, "application/json");
                 using var response = await HttpClient.PostAsync(url, content, CTS.Token);
@@ -82,7 +82,7 @@ namespace TrayScanStandard.PLC.Tasks
 
                 if (!response.IsSuccessStatusCode)
                 {
-                    Logger?.LogError($"WCS BatteryCheck调用失败: Status={response.StatusCode}, Response={responseText}");
+                Logger?.LogError(Loc.Get("LogWcsBatteryCheckFailed"), response.StatusCode, responseText);
                     return false;
                 }
 
@@ -97,22 +97,22 @@ namespace TrayScanStandard.PLC.Tasks
 
                 if (!hasCode)
                 {
-                    Logger?.LogError($"WCS BatteryCheck响应解析失败: {responseText}");
+                Logger?.LogError(Loc.Get("LogWcsBatteryCheckParseFailed"), responseText);
                     return false;
                 }
 
                 if (responseCode != 0)
                 {
-                    Logger?.LogError($"WCS BatteryCheck业务失败: Code={responseCode}, Message={responseMessage}");
+                Logger?.LogError(Loc.Get("LogWcsBatteryCheckBusinessFailed"), responseCode, responseMessage);
                     return false;
                 }
 
-                Logger?.LogInformation($"WCS BatteryCheck成功: {responseText}");
+            Logger?.LogInformation(Loc.Get("LogWcsBatteryCheckSuccess"), responseText);
                 return true;
             }
             catch (Exception ex)
             {
-                Logger?.LogError(ex, "调用WCS BatteryCheck出现异常");
+            Logger?.LogError(ex, Loc.Get("LogWcsBatteryCheckException"));
                 return false;
             }
         }

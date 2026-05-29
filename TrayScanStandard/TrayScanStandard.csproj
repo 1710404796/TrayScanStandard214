@@ -10,7 +10,7 @@
 	  <Platforms>AnyCPU;x64</Platforms>
 	  <PlatformTarget>x64</PlatformTarget>
 	  <Prefer32Bit>false</Prefer32Bit>
-	  <ApplicationIcon>灵西机器人原色.ico</ApplicationIcon>
+	  <ApplicationIcon>Images\catl.ico</ApplicationIcon>
 
   </PropertyGroup>
 
@@ -27,7 +27,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="灵西机器人原色.ico" />
+    <Content Include="Images\catl.ico" />
   </ItemGroup>
 
   

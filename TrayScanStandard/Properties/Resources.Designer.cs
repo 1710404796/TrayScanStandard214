@@ -19,7 +19,7 @@ namespace TrayScanStandard.Properties {
     // 类通过类似于 ResGen 或 Visual Studio 的工具自动生成的。
     // 若要添加或移除成员，请编辑 .ResX 文件，然后重新运行 ResGen
     // (以 /str 作为命令选项)，或重新生成 VS 项目。
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     public class Resources {
@@ -160,7 +160,7 @@ namespace TrayScanStandard.Properties {
         }
         
         /// <summary>
-        ///   查找类似 AddUserInformation 的本地化字符串。
+        ///   查找类似 新增用户信息 的本地化字符串。
         /// </summary>
         public static string AddUserInformation {
             get {
@@ -633,6 +633,24 @@ namespace TrayScanStandard.Properties {
         public static string CurrentOperator {
             get {
                 return ResourceManager.GetString("CurrentOperator", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   查找类似 中文 的本地化字符串。
+        /// </summary>
+        public static string LanguageChinese {
+            get {
+                return ResourceManager.GetString("LanguageChinese", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   查找类似 English 的本地化字符串。
+        /// </summary>
+        public static string LanguageEnglish {
+            get {
+                return ResourceManager.GetString("LanguageEnglish", resourceCulture);
             }
         }
         
@@ -1218,6 +1236,51 @@ namespace TrayScanStandard.Properties {
         public static string ManagementOfBatteryCellTypes {
             get {
                 return ResourceManager.GetString("ManagementOfBatteryCellTypes", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   查找类似 电芯条码显示 的本地化字符串。
+        /// </summary>
+        public static string NavigationBarcodeDisplay {
+            get {
+                return ResourceManager.GetString("NavigationBarcodeDisplay", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   查找类似 相机管理界面 的本地化字符串。
+        /// </summary>
+        public static string NavigationCameraManagement {
+            get {
+                return ResourceManager.GetString("NavigationCameraManagement", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   查找类似 光源管理界面 的本地化字符串。
+        /// </summary>
+        public static string NavigationLightManagement {
+            get {
+                return ResourceManager.GetString("NavigationLightManagement", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   查找类似 扫码日志界面 的本地化字符串。
+        /// </summary>
+        public static string NavigationScanLog {
+            get {
+                return ResourceManager.GetString("NavigationScanLog", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   查找类似 用户管理界面 的本地化字符串。
+        /// </summary>
+        public static string NavigationUserManagement {
+            get {
+                return ResourceManager.GetString("NavigationUserManagement", resourceCulture);
             }
         }
         
@@ -2118,15 +2181,6 @@ namespace TrayScanStandard.Properties {
         public static string StorageLocationNumber {
             get {
                 return ResourceManager.GetString("StorageLocationNumber", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   查找类似  的本地化字符串。
-        /// </summary>
-        public static string String1 {
-            get {
-                return ResourceManager.GetString("String1", resourceCulture);
             }
         }
         

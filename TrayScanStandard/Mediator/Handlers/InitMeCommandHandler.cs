@@ -109,18 +109,18 @@ namespace TrayScanStandard.Mediator.Handlers
                         BaudRate: baudRate));
                     if (string.IsNullOrWhiteSpace(guid))
                     {
-                        logger.LogError($"[光源连接] 失败，Type={s.Type}, Com={s.Com}, Baud={baudRate}");
+                        logger.LogError(Loc.Get("LogLightConnectFailed"), s.Type, s.Com, baudRate);
                         return null;
                     }
 
                     var cst = await mediator.Send(new GetLightQuery(guid));
                     if (cst == null)
                     {
-                        logger.LogError($"[光源连接] 获取实例失败，Type={s.Type}, Com={s.Com}, Guid={guid}");
+                        logger.LogError(Loc.Get("LogLightGetInstanceFailed"), s.Type, s.Com, guid);
                         return null;
                     }
 
-                    logger.LogInformation($"[光源连接] 成功，Type={s.Type}, Com={s.Com}, Guid={guid}");
+                    logger.LogInformation(Loc.Get("LogLightConnectSuccess"), s.Type, s.Com, guid);
                     return cst;
                 }).TraverseSerial(s => s);
 
@@ -128,7 +128,7 @@ namespace TrayScanStandard.Mediator.Handlers
             MainStorage.CST = cstList.Where(s => s != null).Select(s => s!);
             var lightSuccess = cstList.Count(s => s != null);
             var lightFail = MainStorage.Saves.LightInfos.Length - lightSuccess;
-            logger.LogInformation($"[光源初始化] 完成，成功={lightSuccess}，失败={lightFail}");
+            logger.LogInformation(Loc.Get("LogLightInitCompleted"), lightSuccess, lightFail);
             //var sol= CodeDetectExtensions
             //    .LoadSolution(new VMSolutionInfo(@"test.sol", ""));
             //Console.WriteLine(sol);
@@ -143,12 +143,12 @@ namespace TrayScanStandard.Mediator.Handlers
             // 算法加载
             var algores = await vmWebAIClient.CreateAlgoAsync(FilenameHelper.AppPath + @"test.sol", LinxUniverse.Algo.Common.DetectType.VisionMaster);
 
-            logger.LogInformation("算法加载结果: {Result}", algores);
+            logger.LogInformation(Loc.Get("LogAlgoLoadResult"), algores);
 
 
             if (MainStorage.CST == null) 
             { 
-                logger.LogError("光源初始化失败");
+                logger.LogError(Loc.Get("LogLightInitFailed"));
                 MessageBox.Show("光源初始化失败", "光源初始化失败", MessageBoxButton.OK, MessageBoxImage.Error);
                 return;
             }
@@ -227,22 +227,22 @@ namespace TrayScanStandard.Mediator.Handlers
                 var completed = await Task.WhenAny(initTask, Task.Delay(plcInitTimeoutMs, cacheService.Token));
                 if (completed != initTask)
                 {
-                    logger.LogWarning($"[PLC初始化] 超时({plcInitTimeoutMs}ms)，地址={MainStorage.Saves.PLCIP}，后续可手动重试");
+                    logger.LogWarning(Loc.Get("LogPlcInitTimeout"), plcInitTimeoutMs, MainStorage.Saves.PLCIP);
                     return;
                 }
 
                 await initTask;
                 pLCTaskService.RegisterTask<ScanTheCodeTask>();
                 pLCTaskService.RegisterTask<ScanEndTask>();
-                logger.LogInformation($"[PLC初始化] 完成，地址={MainStorage.Saves.PLCIP}");
+                logger.LogInformation(Loc.Get("LogPlcInitCompleted"), MainStorage.Saves.PLCIP);
             }
             catch (OperationCanceledException) when (cacheService.Token.IsCancellationRequested)
             {
-                logger.LogInformation($"[PLC初始化] 已取消，地址={MainStorage.Saves.PLCIP}");
+                logger.LogInformation(Loc.Get("LogPlcInitCanceled"), MainStorage.Saves.PLCIP);
             }
             catch (Exception ex)
             {
-                logger.LogError(ex, $"[PLC初始化] 失败，地址={MainStorage.Saves.PLCIP}");
+                logger.LogError(ex, Loc.Get("LogPlcInitFailed"), MainStorage.Saves.PLCIP);
             }
         }
     }

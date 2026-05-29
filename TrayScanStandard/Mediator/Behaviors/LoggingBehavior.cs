@@ -37,22 +37,21 @@ namespace TrayScanStandard.Mediator.Behaviors
 
                 if (logEnable)
                 {
-                    _logger.LogInformation($"正在执行: {typeof(TRequest).Name}");
-                    _logger.LogDebug("请求数据: {data}", request);
+                    _logger.LogInformation(Loc.Get("LogExecutingRequest"), typeof(TRequest).Name);
+                    _logger.LogDebug(Loc.Get("LogRequestData"), request);
                 }
 
                 var response = await next();
                 if (logEnable)
                 {
-                    _logger.LogDebug("回复数据: {data}", response);
-
+                    _logger.LogDebug(Loc.Get("LogResponseData"), response);
                 }
 
                 return response;
             }
             catch (Exception ex)
             {
-                _logger.LogError(ex, "处理请求发生错误: {Request}", typeof(TRequest).Name);
+                _logger.LogError(ex, Loc.Get("LogProcessingRequestError"), typeof(TRequest).Name);
                 throw;
             }
         }

@@ -43,7 +43,7 @@ public partial class BatteryManagerViewModel : ObservableRecipient
         var np = new BatteryTypeInfo();
         // 弹出界面设置托盘信息
         _battery.Add(np);
-        _logger.LogInformation($"添加托盘");
+        _logger.LogInformation(Loc.Get("LogAddPallet"));
         _context.BatteryTypeInfos.Add(np);
     }
 
@@ -52,12 +52,12 @@ public partial class BatteryManagerViewModel : ObservableRecipient
     {
         if (_selectedBattery == null)
         {
-            MessageBox.Show("请选择要删除的托盘");
+            MessageBox.Show(Loc.Get("SelectTrayToDelete"));
             return;
         }
 
         _context.BatteryTypeInfos.Remove(_selectedBattery);
-        _logger.LogInformation($"删除托盘{_selectedBattery.TypeName}");
+        _logger.LogInformation(Loc.Get("LogDeletePallet"), _selectedBattery.TypeName);
         _battery.Remove(_selectedBattery);
     }
 
@@ -72,12 +72,12 @@ public partial class BatteryManagerViewModel : ObservableRecipient
         try
         {
             var cnt = _context.SaveChanges();
-            _logger.LogInformation("影响{cnt}行", cnt);
+            _logger.LogInformation(Loc.Get("LogAffectedRows"), cnt);
             // 刷新2d的
         }
         catch (Exception exception)
         {
-            MessageBox.Show($"保存失败: {exception}");
+            MessageBox.Show(Loc.Format("SaveFailed", exception));
             // throw;
         }
     }

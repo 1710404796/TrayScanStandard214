@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:TrayScanStandard"
         mc:Ignorable="d"
-        xmlns:lang="clr-namespace:TrayScanStandard.Properties"
+        xmlns:i18n="clr-namespace:TrayScanStandard"
         Loaded="Window_Loaded"
         Closed="Window_Closed" 
         Closing="Window_Closing"
@@ -14,24 +14,24 @@
         xmlns:view="clr-namespace:TrayScanStandard.View"
         xmlns:ui="http://schemas.modernwpf.com/2019"
         ui:WindowHelper.UseModernWindowStyle="True"
-        Title="MainWindow" Height="800" Width="1440">
-    <Grid>
+        Title="{i18n:Loc Key=SoftwareTitle}" Height="800" Width="1440">
+    <Grid Background="{DynamicResource SystemControlBackgroundChromeWhiteBrush}">
 
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="220"></ColumnDefinition>
+            <ColumnDefinition Width="270"></ColumnDefinition>
             <ColumnDefinition></ColumnDefinition>
             <!--<ColumnDefinition></ColumnDefinition>-->
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
-            <RowDefinition Height="70"></RowDefinition>
+            <RowDefinition Height="84"></RowDefinition>
             <RowDefinition></RowDefinition>
         </Grid.RowDefinitions>
 
         <!--<Image  Source="Images/beier.png" Opacity="0.2" Grid.Column="1" Grid.Row="1" ></Image>-->
 
-        <Border CornerRadius="20" 
+        <Border CornerRadius="22" 
                 Visibility="{Binding ViewModel.HasBackGround}"
-                Margin="20" 
+                Margin="16,12,20,20" 
                 Grid.Column="1" 
                 Grid.Row="1">
             <Border.Background>
@@ -39,11 +39,23 @@
             </Border.Background>
         </Border>
 
-        <TextBox VerticalAlignment="Center"
-                   FontSize="20" 
-                   Text="{Binding ViewModel.Saves.TrayScanStandardName, Mode=TwoWay}"
-                   HorizontalAlignment="Center">
-        </TextBox>
+        <Border Grid.ColumnSpan="2"
+                Margin="14,14,20,0"
+                Padding="18,10"
+                CornerRadius="16"
+                Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+            <Grid>
+                <TextBox VerticalAlignment="Center"
+                         FontSize="22" 
+                         FontWeight="SemiBold"
+                         Text="{Binding ViewModel.Saves.TrayScanStandardName, Mode=TwoWay}"
+                         HorizontalAlignment="Center"
+                         Background="Transparent"
+                         BorderThickness="0"
+                         TextAlignment="Center">
+                </TextBox>
+            </Grid>
+        </Border>
         <!--<TextBlock Grid.Column="1"
            VerticalAlignment="Center"
            HorizontalAlignment="Center"
@@ -53,7 +65,7 @@
 
         </TextBlock>-->
       
-        <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
+        <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,12,0">
 
             <!-- <StackPanel></StackPanel> -->
             <!--<Image 
@@ -80,7 +92,7 @@
 
             <TextBlock VerticalAlignment="Center"
                        Margin="10,0,0,0"
-                       Text="{x:Static lang:Resources.CurrentOperator}"
+                       Text="{i18n:Loc Key=CurrentOperator}"
                        Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
                        FontSize="15" >
             </TextBlock>
@@ -93,81 +105,81 @@
             </TextBlock>
 
             <!--<Button Click="Button_Click">Test</Button>-->
-            <Button Margin="10,0,20,0"
+            <Button Margin="10,0,18,0"
+                    MinWidth="88"
+                    Height="32"
                     Command="{Binding ViewModel.SignOutCommand}"
-                    Content="{x:Static lang:Resources.Logout}"
+                    Content="{i18n:Loc Key=Logout}"
                     VerticalAlignment="Center">
             </Button>
 
             <ComboBox VerticalAlignment="Center"
-                      Margin="0,0,20,0"
-                      Width="100"
+                      Margin="0,0,8,0"
+                      Width="132"
+                      Height="32"
                       SelectionChanged="SelectLangBox_SelectionChanged"
                       x:Name="SelectLangBox">
-                <ComboBoxItem >中文</ComboBoxItem>
-                <ComboBoxItem>English</ComboBoxItem>
-                <ComboBoxItem>Magyar nyelv</ComboBoxItem>
+                <ComboBoxItem Content="{i18n:Loc Key=LanguageChinese}" />
+                <ComboBoxItem Content="{i18n:Loc Key=LanguageEnglish}" />
+                <!--<ComboBoxItem>Magyar nyelv</ComboBoxItem>-->
             </ComboBox>
         </StackPanel>
 
-        <StackPanel Grid.Row="1" Visibility="Visible">
+        <Border Grid.Row="1"
+                Margin="14,12,10,20"
+                Padding="10,12"
+                CornerRadius="18"
+                Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+            <StackPanel Visibility="Visible">
 
             <RadioButton Style="{StaticResource MenuRadioButtonStyle}" 
                          Cursor="Hand"
                          IsChecked="True"
-                         Click="RadioButton_Click">
-                电芯条码显示
-            </RadioButton>
+                         Click="RadioButton_Click"
+                         Content="{i18n:Loc Key=NavigationBarcodeDisplay}" />
 
             <RadioButton Style="{StaticResource MenuRadioButtonStyle}" 
                          Cursor="Hand"
                          IsChecked="True"
                          x:Name="CameraList"
-                         Click="CameraList_Click">
-                相机管理界面
-            </RadioButton>
+                         Click="CameraList_Click"
+                         Content="{i18n:Loc Key=NavigationCameraManagement}" />
 
             <RadioButton Style="{StaticResource MenuRadioButtonStyle}" 
                          Cursor="Hand"
                          x:Name="LightBtn"
-                         Click="LightBtn_Click">
-                光源管理界面
-            </RadioButton>
+                         Click="LightBtn_Click"
+                         Content="{i18n:Loc Key=NavigationLightManagement}" />
 
             <RadioButton Style="{StaticResource MenuRadioButtonStyle}" 
                          Cursor="Hand"
                          x:Name="ZPALgo"
-                         Click="ZPALgo_Click">
-                扫码日志界面
-            </RadioButton>
+                         Click="ZPALgo_Click"
+                         Content="{i18n:Loc Key=NavigationScanLog}" />
 
             <RadioButton Style="{StaticResource MenuRadioButtonStyle}" 
                          Cursor="Hand"
                          x:Name="BatteryManager"
-                         Click="BatteryManager_Click">
-                电芯种类管理
-            </RadioButton>
+                         Click="BatteryManager_Click"
+                         Content="{i18n:Loc Key=ManagementOfBatteryCellTypes}" />
 
             <RadioButton Style="{StaticResource MenuRadioButtonStyle}" 
                          Cursor="Hand"
                          x:Name="LogDash"
-                         Click="LogDash_Click">
-                日志窗口
-            </RadioButton>
+                         Click="LogDash_Click"
+                         Content="{i18n:Loc Key=LogWindow}" />
 
             <RadioButton Style="{StaticResource MenuRadioButtonStyle}" 
                          Cursor="Hand"
                          x:Name="Setting"
-                         Click="Setting_Click">
-                程序参数设定
-            </RadioButton>
+                         Click="Setting_Click"
+                         Content="{i18n:Loc Key=ParameterSettings}" />
 
             <RadioButton Style="{StaticResource MenuRadioButtonStyle}" 
                          Cursor="Hand"
                          x:Name="PowerManager"
-                         Click="PowerManager_Click">
-                用户管理界面   
-            </RadioButton>
+                         Click="PowerManager_Click"
+                         Content="{i18n:Loc Key=NavigationUserManagement}" />
 
             <!--<CheckBox HorizontalAlignment="Center" 
                 IsChecked="{Binding ViewModel.InsSaves.TestModel, UpdateSourceTrigger=PropertyChanged}"
@@ -175,12 +187,13 @@
                 Click="CheckBox_Click_1"
               >测试模式</CheckBox>-->
 
-        </StackPanel>
+            </StackPanel>
+        </Border>
 
         <Frame Grid.Row="1"
                Grid.Column="1"
                NavigationUIVisibility="Hidden"
-               Margin="5,5,25,25"
+               Margin="0,8,24,24"
                x:Name="ContentFrame">       
         </Frame>
 

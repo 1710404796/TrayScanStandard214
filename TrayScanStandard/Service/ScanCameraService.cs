@@ -64,7 +64,7 @@ namespace TrayScanStandard.Service
 
             int successCount = cameras.Count(c => c.IsRight);
             int failCount = cameras.Length - successCount;
-            logger.LogInformation($"[相机初始化] 完成: 总数={cameras.Length}, 成功={successCount}, 失败={failCount}");
+            logger.LogInformation(Loc.Get("LogCameraInitCompleted"), cameras.Length, successCount, failCount);
 
             EnsureMonitorThreadStarted();
 
@@ -97,12 +97,12 @@ namespace TrayScanStandard.Service
                     cam.Destroy().Match(
                         Right: _ =>
                         {
-                            logger.LogInformation($"相机[{cameraIdx}]资源释放成功，阶段: {stage}");
+            logger.LogInformation(Loc.Get("LogCameraReleaseSuccess"), cameraIdx, stage);
                             return 0;
                         },
                         Left: err =>
                         {
-                            logger.LogWarning($"相机[{cameraIdx}]资源释放失败，阶段: {stage}，错误: {err}");
+            logger.LogWarning(Loc.Get("LogCameraReleaseFailed"), cameraIdx, stage, err);
                             return 0;
                         });
                     return 0;
@@ -188,7 +188,7 @@ namespace TrayScanStandard.Service
                             BcrBorderViewModels[arrayIdx].IsConnect = camera.IsConnect();
                         }
 
-                        logger.LogInformation($"手动重连相机[{cameraIdx}]成功");
+            logger.LogInformation(Loc.Get("LogManualReconnectSuccess"), cameraIdx);
                         return Right<string, bool>(true);
                     },
                     Left: err =>
@@ -203,7 +203,7 @@ namespace TrayScanStandard.Service
                             BcrBorderViewModels[arrayIdx].IsConnect = false;
                         }
 
-                        logger.LogWarning($"手动重连相机[{cameraIdx}]失败: {err}");
+            logger.LogWarning(Loc.Get("LogManualReconnectFailed"), cameraIdx, err);
                         return Left<string, bool>(err);
                     });
             }
@@ -222,7 +222,7 @@ namespace TrayScanStandard.Service
                 }
                 catch (Exception ex)
                 {
-                    logger.LogError(ex, "相机监听线程异常");
+            logger.LogError(ex, Loc.Get("LogCameraListenerException"));
                 }
 
                 // 原有逻辑说明：每 10 秒巡检一次，收到取消信号时退出线程。
@@ -282,12 +282,12 @@ namespace TrayScanStandard.Service
             result.Match(
                 Right: _ =>
                 {
-                    logger.LogInformation($"相机[{cameraIdx}]连接成功", string.IsNullOrWhiteSpace(addressText) ? "<empty>" : addressText);
+                    logger.LogInformation(Loc.Get("LogCameraConnectSuccess"), cameraIdx);
                     return 0;
                 },
                 Left: error =>
                 {
-                    logger.LogWarning($"相机[{cameraIdx}]连接失败，错误: {error}", string.IsNullOrWhiteSpace(addressText) ? "<empty>" : addressText, error);
+                    logger.LogWarning(Loc.Get("LogCameraConnectFailed"), cameraIdx, error);
                     return 0;
                 });
 

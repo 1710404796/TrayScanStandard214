@@ -9,8 +9,8 @@
              xmlns:lang="clr-namespace:TrayScanStandard.Properties"
              d:DesignHeight="300" d:DesignWidth="300">
     <Grid>
-        <Border CornerRadius="10" BorderThickness="2" 
-            Padding="5"
+        <Border CornerRadius="14" BorderThickness="2" 
+            Padding="10"
             BorderBrush="{DynamicResource SystemControlPageTextBaseHighBrush}">
             <Grid>
                 <Grid.RowDefinitions>
@@ -20,7 +20,8 @@
 
                 <TextBlock 
                     TextWrapping="Wrap"
-                    FontSize="30"
+                    FontSize="24"
+                    FontWeight="SemiBold"
                     x:Name="GongweiTitle"
                     HorizontalAlignment="Center"
                     Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}" 

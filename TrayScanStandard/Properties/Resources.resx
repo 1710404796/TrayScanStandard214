@@ -134,6 +134,12 @@
     <value>当前操作用户</value>
     <comment>当前操作用户</comment>
   </data>
+  <data name="LanguageChinese" xml:space="preserve">
+    <value>中文</value>
+  </data>
+  <data name="LanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
   <data name="Logout" xml:space="preserve">
     <value>登出</value>
     <comment>登出</comment>
@@ -570,205 +576,36 @@
   </data>
   <data name="AddUserInformation" xml:space="preserve">
     <value>新增用户信息</value>
-    <comment>新增用户信息</comment>
-  </data>
-	<data name="I currently do not have this permission" xml:space="preserve">
-    <value>当前没有此权限</value>
-  </data>
-	<data name="Add" xml:space="preserve">
-    <value>添加</value>
-  </data>
-	<data name="ApplyForFakeBatteries" xml:space="preserve">
-    <value>申请假点芯</value>
-  </data>
-	<data name="Check" xml:space="preserve">
-    <value>勾选</value>
-  </data>
-	<data name="DisassemblyLog" xml:space="preserve">
-    <value>拆盘日志</value>
-  </data>
-	<data name="DeriveCVS" xml:space="preserve">
-    <value>导出为CVS</value>
-  </data>
-	<data name="SaveAndReset" xml:space="preserve">
-    <value>保存并重置</value>
-  </data>
-	<data name="WCSStatus" xml:space="preserve">
-    <value>WCS运行状态</value>
-  </data>
-	<data name="FakeCoreRule" xml:space="preserve">
-    <value>假点芯规则</value>
-  </data>
-	<data name="OrdinaryPointCoreRule" xml:space="preserve">
-    <value>普通电芯规则</value>
-  </data>
-	<data name="Online" xml:space="preserve">
-    <value>在线</value>
-  </data>
-	<data name="Offline" xml:space="preserve">
-    <value>离线</value>
-  </data>
-	<data name="ICurrentlyDoNotHavePermissionToAccessThisPage" xml:space="preserve">
-    <value>当前没有权限访问此页面!</value>
-  </data>
-	<data name="ThereIsNoSuchAddressAvailable" xml:space="preserve">
-    <value>没有此地址</value>
-  </data>
-	<data name="CellBarcodeAndlocalComparison" xml:space="preserve">
-    <value>电芯条码与本地对比!</value>
-  </data>
-	<data name="ThisProgramCanOnlyRunOneInstanceAtATime" xml:space="preserve">
-    <value>本程序一次只能运行一个实例!</value>
-  </data>
-	<data name="GroupTime" xml:space="preserve">
-    <value>组盘时间</value>
-  </data>
-	<data name="NumberOfBatteries" xml:space="preserve">
-    <value>电池数量</value>
-  </data>
-	<data name="BatteryBarcode" xml:space="preserve">
-    <value>电池条码</value>
-  </data>
-	<data name="ThereisMaterial" xml:space="preserve">
-    <value>有料</value>
-  </data>
-	<data name="ItemNumber" xml:space="preserve">
-    <value>料号:</value>
-  </data>
-	<data name="NoUserWithTheSpecifiedIDWasFound" xml:space="preserve">
-    <value>没有找到指定ID的用户</value>
-  </data>
-	<data name="PrepareToObtainTheTray" xml:space="preserve">
-    <value>准备获取托盘</value>
-  </data>
-	<data name="ReportTheDisassemblyDiskInterface" xml:space="preserve">
-    <value>上报拆组盘接口</value>
-  </data>
-	<data name="SkipOneGrabAndLeaveItEmpty" xml:space="preserve">
-    <value>跳过一抓抓取为空</value>
-  </data>
-	<data name="clampingJaw" xml:space="preserve">
-    <value>夹爪:</value>
-  </data>
-	<data name="logOn" xml:space="preserve">
-    <value>登录</value>
-  </data>
-	<data name="UnknownBatteryCellGrade" xml:space="preserve">
-    <value>未知的电芯等级</value>
-  </data>
-	<data name="AnErrorOccurredInTheGroupDiskLog" xml:space="preserve">
-    <value>组盘日志发生错误:</value>
-  </data>
-	<data name="InconsistentBarcodeVerificationReturned" xml:space="preserve">
-    <value>校验条码返回不一致!</value>
-  </data>
-	<data name="PleaseCheckTheLogs" xml:space="preserve">
-    <value>请检查日志</value>
-  </data>
-	<data name="AbnormalStatusOfSchedulingEquipment" xml:space="preserve">
-    <value>调度设备状态异常</value>
-  </data>
-	<data name="AttemptToObtainTable" xml:space="preserve">
-    <value>尝试获取table</value>
-  </data>
-	<data name="OpcTableNotSet" xml:space="preserve">
-    <value>OpcTable未设定</value>
-  </data>
-	<data name="PLCTaskServiceNotConnected" xml:space="preserve">
-    <value>PLCTaskService未连接</value>
-  </data>
-	<data name="ReadDB500" xml:space="preserve">
-    <value>读取DB500</value>
-  </data>
-	<data name="OpenReading" xml:space="preserve">
-    <value>开读</value>
-  </data>
-	<data name="TheBarcodeScannerDoesNotExist" xml:space="preserve">
-    <value>扫码枪不存在</value>
-  </data>
-	<data name="AnErrorOccurredWhileProcessingTheRequest" xml:space="preserve">
-    <value>处理请求发生错误:</value>
-  </data>
-	<data name="TrayNotObtained" xml:space="preserve">
-    <value>未获取到托盘</value>
-  </data>
-	<data name="PLCDataVerification" xml:space="preserve">
-    <value>PLC数据校验</value>
-  </data>
-	<data name="WCSReturnsDataVerification" xml:space="preserve">
-    <value>WCS返回数据校验</value>
-  </data>
-	<data name="RequestStatus" xml:space="preserve">
-    <value>请求状态:</value>
-  </data>
-	<data name="TheUsernameCannotBeEmpty" xml:space="preserve">
-    <value>用户名不能为空</value>
-  </data>
-	<data name="RFCannotBeEmpty" xml:space="preserve">
-    <value>RF不能为空</value>
-  </data>
-	<data name="AddedSuccessfully" xml:space="preserve">
-    <value>添加成功</value>
-  </data>
-	<data name="DeleteSuccessfully" xml:space="preserve">
-    <value>删除成功</value>
-  </data>
-	<data name="AddRuleName" xml:space="preserve">
-    <value>添加规则名称</value>
-  </data>
-	<data name="ComparedToRegularExpressions" xml:space="preserve">
-    <value>与正则表达式</value>
-  </data>
-	<data name="DoYouReallyHaveToGiveUp" xml:space="preserve">
-    <value>真的要放弃吗？</value>
-  </data>
-	<data name="AbandoningConfirmation" xml:space="preserve">
-    <value>放弃确认</value>
-  </data>
-	<data name="DoYouWantToStartTheManualDiskBindingProcess" xml:space="preserve">
-    <value>是否要开始人工绑定盘流程</value>
-  </data>
-	<data name="GroupConfirmation" xml:space="preserve">
-    <value>组盘确认</value>
-  </data>
-	<data name="ConfirmToClearThis" xml:space="preserve">
-    <value>确认要清除此</value>
-  </data>
-	<data name="DoYouRemember" xml:space="preserve">
-    <value>记忆吗?</value>
-  </data>
-	<data name="WriteConfirmation" xml:space="preserve">
-    <value>写入确认</value>
-  </data>
-	<data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
-    <value>确认要强制写入条码吗?</value>
-  </data>
-	<data name="PLCMonitoringProblem" xml:space="preserve">
-    <value>PLC监听出现问题</value>
-  </data>
-	<data name="Error" xml:space="preserve">
-    <value>错误:</value>
-  </data>
-	<data name="String1" xml:space="preserve">
-    <value />
-  </data>
-	<data name="AddUserInformation" xml:space="preserve">
-    <value>AddUserInformation</value>
-    <comment>新增用户信息</comment>
-  </data>
-	<data name="PermissionsSetting" xml:space="preserve">
-    <value>权限设置</value>
-    <comment>权限设置</comment>
-  </data>
-  <data name="PermissionsSetting" xml:space="preserve">
-    <value>权限设定</value>
-    <comment>权限设定</comment>
   </data>
   <data name="I currently do not have this permission" xml:space="preserve">
     <value>当前没有此权限</value>
   </data>
-  <data name="LoginFailed" xml:space="preserve">
-    <value>登录失败</value>
+  <data name="Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="ApplyForFakeBatteries" xml:space="preserve">
+    <value>申请假点芯</value>
+  </data>
+  <data name="Check" xml:space="preserve">
+    <value>勾选</value>
+  </data>
+  <data name="DisassemblyLog" xml:space="preserve">
+    <value>拆盘日志</value>
+  </data>
+  <data name="DeriveCVS" xml:space="preserve">
+    <value>导出为CVS</value>
+  </data>
+  <data name="SaveAndReset" xml:space="preserve">
+    <value>保存并重置</value>
+  </data>
+  <data name="WCSStatus" xml:space="preserve">
+    <value>WCS运行状态</value>
+  </data>
+  <data name="FakeCoreRule" xml:space="preserve">
+    <value>假点芯规则</value>
+  </data>
+  <data name="OrdinaryPointCoreRule" xml:space="preserve">
+    <value>普通电芯规则</value>
   </data>
   <data name="Online" xml:space="preserve">
     <value>在线</value>
@@ -777,6 +614,154 @@
   <data name="Offline" xml:space="preserve">
     <value>离线</value>
     <comment>离线</comment>
+  </data>
+  <data name="ICurrentlyDoNotHavePermissionToAccessThisPage" xml:space="preserve">
+    <value>当前没有权限访问此页面!</value>
+  </data>
+  <data name="ThereIsNoSuchAddressAvailable" xml:space="preserve">
+    <value>没有此地址</value>
+  </data>
+  <data name="CellBarcodeAndlocalComparison" xml:space="preserve">
+    <value>电芯条码与本地对比!</value>
+  </data>
+  <data name="ThisProgramCanOnlyRunOneInstanceAtATime" xml:space="preserve">
+    <value>本程序一次只能运行一个实例!</value>
+  </data>
+  <data name="GroupTime" xml:space="preserve">
+    <value>组盘时间</value>
+  </data>
+  <data name="NumberOfBatteries" xml:space="preserve">
+    <value>电池数量</value>
+  </data>
+  <data name="BatteryBarcode" xml:space="preserve">
+    <value>电池条码</value>
+  </data>
+  <data name="ThereisMaterial" xml:space="preserve">
+    <value>有料</value>
+  </data>
+  <data name="ItemNumber" xml:space="preserve">
+    <value>料号:</value>
+  </data>
+  <data name="NoUserWithTheSpecifiedIDWasFound" xml:space="preserve">
+    <value>没有找到指定ID的用户</value>
+  </data>
+  <data name="PrepareToObtainTheTray" xml:space="preserve">
+    <value>准备获取托盘</value>
+  </data>
+  <data name="ReportTheDisassemblyDiskInterface" xml:space="preserve">
+    <value>上报拆组盘接口</value>
+  </data>
+  <data name="SkipOneGrabAndLeaveItEmpty" xml:space="preserve">
+    <value>跳过一抓抓取为空</value>
+  </data>
+  <data name="clampingJaw" xml:space="preserve">
+    <value>夹爪:</value>
+  </data>
+  <data name="logOn" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="UnknownBatteryCellGrade" xml:space="preserve">
+    <value>未知的电芯等级</value>
+  </data>
+  <data name="AnErrorOccurredInTheGroupDiskLog" xml:space="preserve">
+    <value>组盘日志发生错误:</value>
+  </data>
+  <data name="InconsistentBarcodeVerificationReturned" xml:space="preserve">
+    <value>校验条码返回不一致!</value>
+  </data>
+  <data name="PleaseCheckTheLogs" xml:space="preserve">
+    <value>请检查日志</value>
+  </data>
+  <data name="AbnormalStatusOfSchedulingEquipment" xml:space="preserve">
+    <value>调度设备状态异常</value>
+  </data>
+  <data name="AttemptToObtainTable" xml:space="preserve">
+    <value>尝试获取table</value>
+  </data>
+  <data name="OpcTableNotSet" xml:space="preserve">
+    <value>OpcTable未设定</value>
+  </data>
+  <data name="PLCTaskServiceNotConnected" xml:space="preserve">
+    <value>PLCTaskService未连接</value>
+  </data>
+  <data name="ReadDB500" xml:space="preserve">
+    <value>读取DB500</value>
+  </data>
+  <data name="OpenReading" xml:space="preserve">
+    <value>开读</value>
+  </data>
+  <data name="TheBarcodeScannerDoesNotExist" xml:space="preserve">
+    <value>扫码枪不存在</value>
+  </data>
+  <data name="AnErrorOccurredWhileProcessingTheRequest" xml:space="preserve">
+    <value>处理请求发生错误:</value>
+  </data>
+  <data name="TrayNotObtained" xml:space="preserve">
+    <value>未获取到托盘</value>
+  </data>
+  <data name="PLCDataVerification" xml:space="preserve">
+    <value>PLC数据校验</value>
+  </data>
+  <data name="WCSReturnsDataVerification" xml:space="preserve">
+    <value>WCS返回数据校验</value>
+  </data>
+  <data name="RequestStatus" xml:space="preserve">
+    <value>请求状态:</value>
+  </data>
+  <data name="TheUsernameCannotBeEmpty" xml:space="preserve">
+    <value>用户名不能为空</value>
+  </data>
+  <data name="RFCannotBeEmpty" xml:space="preserve">
+    <value>RF不能为空</value>
+  </data>
+  <data name="AddedSuccessfully" xml:space="preserve">
+    <value>添加成功</value>
+  </data>
+  <data name="DeleteSuccessfully" xml:space="preserve">
+    <value>删除成功</value>
+  </data>
+  <data name="AddRuleName" xml:space="preserve">
+    <value>添加规则名称</value>
+  </data>
+  <data name="ComparedToRegularExpressions" xml:space="preserve">
+    <value>与正则表达式</value>
+  </data>
+  <data name="DoYouReallyHaveToGiveUp" xml:space="preserve">
+    <value>真的要放弃吗？</value>
+  </data>
+  <data name="AbandoningConfirmation" xml:space="preserve">
+    <value>放弃确认</value>
+  </data>
+  <data name="DoYouWantToStartTheManualDiskBindingProcess" xml:space="preserve">
+    <value>是否要开始人工绑定盘流程</value>
+  </data>
+  <data name="GroupConfirmation" xml:space="preserve">
+    <value>组盘确认</value>
+  </data>
+  <data name="ConfirmToClearThis" xml:space="preserve">
+    <value>确认要清除此</value>
+  </data>
+  <data name="DoYouRemember" xml:space="preserve">
+    <value>记忆吗？</value>
+  </data>
+  <data name="WriteConfirmation" xml:space="preserve">
+    <value>写入确认</value>
+  </data>
+  <data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
+    <value>确认要强制写入条码吗?</value>
+  </data>
+  <data name="PLCMonitoringProblem" xml:space="preserve">
+    <value>PLC监听出现问题</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>错误:</value>
+  </data>
+  <data name="PermissionsSetting" xml:space="preserve">
+    <value>权限设定</value>
+    <comment>权限设定</comment>
+  </data>
+  <data name="LoginFailed" xml:space="preserve">
+    <value>登录失败</value>
   </data>
   <data name="ScannerInterface" xml:space="preserve">
     <value>扫码器界面</value>
@@ -822,6 +807,21 @@
   </data>
   <data name="WCSLog" xml:space="preserve">
     <value>WCS日志</value>
+  </data>
+  <data name="NavigationBarcodeDisplay" xml:space="preserve">
+    <value>电芯条码显示</value>
+  </data>
+  <data name="NavigationCameraManagement" xml:space="preserve">
+    <value>相机管理界面</value>
+  </data>
+  <data name="NavigationLightManagement" xml:space="preserve">
+    <value>光源管理界面</value>
+  </data>
+  <data name="NavigationScanLog" xml:space="preserve">
+    <value>扫码日志界面</value>
+  </data>
+  <data name="NavigationUserManagement" xml:space="preserve">
+    <value>用户管理界面</value>
   </data>
   <data name="PLCIP Address" xml:space="preserve">
     <value>PLCIP地址</value>
@@ -892,24 +892,6 @@
   <data name="AbandoningDetermination" xml:space="preserve">
     <value>放弃确认</value>
   </data>
-  <data name="TheUsernameCannotBeEmpty" xml:space="preserve">
-    <value>用户名不能为空</value>
-  </data>
-  <data name="RFCannotBeEmpty" xml:space="preserve">
-    <value>RF不能为空</value>
-  </data>
-  <data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
-    <value>确认要强制写入条码吗?</value>
-  </data>
-  <data name="WriteConfirmation" xml:space="preserve">
-    <value>写入确认</value>
-  </data>
-  <data name="ConfirmToClearThis" xml:space="preserve">
-    <value>确认要清除此</value>
-  </data>
-  <data name="DoYouRemember" xml:space="preserve">
-    <value>记忆吗？</value>
-  </data>
   <data name="PleaseSelectTheTrayToDelete" xml:space="preserve">
     <value>请选择要删除的托盘</value>
   </data>
@@ -978,5 +960,557 @@
   </data>
   <data name="Fail" xml:space="preserve">
     <value>失败</value>
+  </data>
+  <data name="DisplayItems" xml:space="preserve">
+    <value>显示条目</value>
+  </data>
+  <data name="ExportAll" xml:space="preserve">
+    <value>导出全部</value>
+  </data>
+  <data name="SelectItem" xml:space="preserve">
+    <value>勾选</value>
+  </data>
+  <data name="ScanTime" xml:space="preserve">
+    <value>扫码时间</value>
+  </data>
+  <data name="RecognizedBarcodeCount" xml:space="preserve">
+    <value>识别条码数</value>
+  </data>
+  <data name="TrayInfo" xml:space="preserve">
+    <value>托盘信息</value>
+  </data>
+  <data name="TrayContent" xml:space="preserve">
+    <value>托盘内容</value>
+  </data>
+  <data name="PowerSettingPageTitle" xml:space="preserve">
+    <value>权限设定页面</value>
+  </data>
+  <data name="CameraView" xml:space="preserve">
+    <value>相机界面</value>
+  </data>
+  <data name="CaptureAll" xml:space="preserve">
+    <value>全部拍摄</value>
+  </data>
+  <data name="ClearDebugData" xml:space="preserve">
+    <value>清除调试数据</value>
+  </data>
+  <data name="ProductModelFilter" xml:space="preserve">
+    <value>产品型号过滤:</value>
+  </data>
+  <data name="CameraSettings" xml:space="preserve">
+    <value>相机设置</value>
+  </data>
+  <data name="CameraType" xml:space="preserve">
+    <value>相机类型</value>
+  </data>
+  <data name="ConnectionType" xml:space="preserve">
+    <value>连接方式</value>
+  </data>
+  <data name="ConnectionValue" xml:space="preserve">
+    <value>连接值</value>
+  </data>
+  <data name="BackupExposure" xml:space="preserve">
+    <value>备用曝光</value>
+  </data>
+  <data name="BatteryScheme" xml:space="preserve">
+    <value>电池方案:</value>
+  </data>
+  <data name="DebugExposure" xml:space="preserve">
+    <value>调试曝光:</value>
+  </data>
+  <data name="CaptureButton" xml:space="preserve">
+    <value>拍摄</value>
+  </data>
+  <data name="DetectButton" xml:space="preserve">
+    <value>检测</value>
+  </data>
+  <data name="AutoRoi" xml:space="preserve">
+    <value>ROI自动框定</value>
+  </data>
+  <data name="AutoRoiPadding" xml:space="preserve">
+    <value>自动ROI边距(像素):</value>
+  </data>
+  <data name="AutoSortRoi" xml:space="preserve">
+    <value>ROI自动排序整理</value>
+  </data>
+  <data name="BatchSize" xml:space="preserve">
+    <value>批量设置尺寸:</value>
+  </data>
+  <data name="WidthLabel" xml:space="preserve">
+    <value>宽度:</value>
+  </data>
+  <data name="HeightLabel" xml:space="preserve">
+    <value>高度:</value>
+  </data>
+  <data name="TopLabel" xml:space="preserve">
+    <value>上:</value>
+  </data>
+  <data name="LeftLabel" xml:space="preserve">
+    <value>左:</value>
+  </data>
+  <data name="WidthShortLabel" xml:space="preserve">
+    <value>宽:</value>
+  </data>
+  <data name="HeightShortLabel" xml:space="preserve">
+    <value>高:</value>
+  </data>
+  <data name="ChannelLabel" xml:space="preserve">
+    <value>通道:</value>
+  </data>
+  <data name="ApplyToAllBorders" xml:space="preserve">
+    <value>应用到所有边框</value>
+  </data>
+  <data name="DeleteSelectedBox" xml:space="preserve">
+    <value>删除该选定框</value>
+  </data>
+  <data name="ClearAllSelectedBoxes" xml:space="preserve">
+    <value>清理所有选定框</value>
+  </data>
+  <data name="RefreshSyncLevels" xml:space="preserve">
+    <value>刷新(同步档位数据)</value>
+  </data>
+  <data name="ResetPanel" xml:space="preserve">
+    <value>重置此面板</value>
+  </data>
+  <data name="NormalStatus" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="ProductModel" xml:space="preserve">
+    <value>产品型号：</value>
+  </data>
+  <data name="ScanButton" xml:space="preserve">
+    <value>扫码</value>
+  </data>
+  <data name="VirtualView" xml:space="preserve">
+    <value>虚拟界面</value>
+  </data>
+  <data name="LightManagerTitle" xml:space="preserve">
+    <value>光源管理器</value>
+  </data>
+  <data name="LightManagerConfig" xml:space="preserve">
+    <value>光源管理配置</value>
+  </data>
+  <data name="ComPort" xml:space="preserve">
+    <value>COM 端口</value>
+  </data>
+  <data name="LightValuesCommaSeparated" xml:space="preserve">
+    <value>光源值 (逗号分隔)</value>
+  </data>
+  <data name="AddNewLight" xml:space="preserve">
+    <value>添加新光源</value>
+  </data>
+  <data name="EditSelectedLight" xml:space="preserve">
+    <value>编辑选中光源</value>
+  </data>
+  <data name="LightSelection" xml:space="preserve">
+    <value>光源选择:</value>
+  </data>
+  <data name="RefreshButton" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="LightValue" xml:space="preserve">
+    <value>光源值:</value>
+  </data>
+  <data name="CommaSeparatedHint" xml:space="preserve">
+    <value>使用逗号分隔多个值 (例如: 100,120,150)</value>
+  </data>
+  <data name="AddLight" xml:space="preserve">
+    <value>添加光源</value>
+  </data>
+  <data name="SaveChangesButton" xml:space="preserve">
+    <value>保存修改</value>
+  </data>
+  <data name="DeleteLight" xml:space="preserve">
+    <value>删除光源</value>
+  </data>
+  <data name="WcsIpPort" xml:space="preserve">
+    <value>WCSIP：端口</value>
+  </data>
+  <data name="PlcIpAddressLine" xml:space="preserve">
+    <value>物流线PLCIP地址</value>
+  </data>
+  <data name="CameraCountLabel" xml:space="preserve">
+    <value>相机个数</value>
+  </data>
+  <data name="SystemCodeLabel" xml:space="preserve">
+    <value>系统编号</value>
+  </data>
+  <data name="HouseCodeLabel" xml:space="preserve">
+    <value>库位号</value>
+  </data>
+  <data name="DeviceCodeLabel" xml:space="preserve">
+    <value>设备号</value>
+  </data>
+  <data name="CameraEnableLabel" xml:space="preserve">
+    <value>相机是否启用</value>
+  </data>
+  <data name="AlgoEnableLabel" xml:space="preserve">
+    <value>算法是否启用</value>
+  </data>
+  <data name="BackgroundEnableLabel" xml:space="preserve">
+    <value>是否有背景</value>
+  </data>
+  <data name="ExitConfirmation" xml:space="preserve">
+    <value>确定要关闭吗</value>
+  </data>
+  <data name="ExitConfirmationTitle" xml:space="preserve">
+    <value>关闭确认</value>
+  </data>
+  <data name="NoPermissionCloseSoftware" xml:space="preserve">
+    <value>您当前没有权限关闭软件</value>
+  </data>
+  <data name="CloseSoftware" xml:space="preserve">
+    <value>关闭软件</value>
+  </data>
+  <data name="LightInitFailed" xml:space="preserve">
+    <value>光源初始化失败</value>
+  </data>
+  <data name="AlgorithmLoadError" xml:space="preserve">
+    <value>算法加载错误</value>
+  </data>
+  <data name="CnnAlgorithmLoadError" xml:space="preserve">
+    <value>cnn算法加载错误</value>
+  </data>
+  <data name="UserNotFoundLogin" xml:space="preserve">
+    <value>用户不存在，请检查输入的ID卡号是否正确。</value>
+  </data>
+  <data name="LoginFailedTitle" xml:space="preserve">
+    <value>登录失败</value>
+  </data>
+  <data name="ExecutingRequest" xml:space="preserve">
+    <value>正在执行: {0}</value>
+  </data>
+  <data name="RequestDataLog" xml:space="preserve">
+    <value>请求数据: {0}</value>
+  </data>
+  <data name="ResponseDataLog" xml:space="preserve">
+    <value>回复数据: {0}</value>
+  </data>
+  <data name="ProcessingRequestError" xml:space="preserve">
+    <value>处理请求发生错误: {0}</value>
+  </data>
+  <data name="ReceivedDetectionTask" xml:space="preserve">
+    <value>收到检测任务</value>
+  </data>
+  <data name="DetectionFailedReason" xml:space="preserve">
+    <value>检测失败 错误原因:{0}</value>
+  </data>
+  <data name="WriteWarningLogFailed" xml:space="preserve">
+    <value>写入报警日志失败</value>
+  </data>
+  <data name="WriteWarningLogError" xml:space="preserve">
+    <value>写入报警发生错误 ex: {0}</value>
+  </data>
+  <data name="DetectingImage" xml:space="preserve">
+    <value>检测{0}图片</value>
+  </data>
+  <data name="RecognitionFinishedPendingPush" xml:space="preserve">
+    <value>识别完毕，待推送</value>
+  </data>
+  <data name="PushCompletedGetResult" xml:space="preserve">
+    <value>推送完成 获取结果</value>
+  </data>
+  <data name="SavingDataFrame" xml:space="preserve">
+    <value>保存数据帧</value>
+  </data>
+  <data name="SaveDataFrameError" xml:space="preserve">
+    <value>存数据帧错误</value>
+  </data>
+  <data name="ClearAndPushNewData" xml:space="preserve">
+    <value>清空数据，推送新数据</value>
+  </data>
+  <data name="ReturnData" xml:space="preserve">
+    <value>返回数据</value>
+  </data>
+  <data name="InitSystemFailedCheckConnections" xml:space="preserve">
+    <value>系统初始化失败,请逐一检查相机、光源、PLC、WCS连接状态</value>
+  </data>
+  <data name="InitPartialFailedCameraReady" xml:space="preserve">
+    <value>系统初始化部分失败，但相机模块已就绪，进入部分可用状态</value>
+  </data>
+  <data name="InitCheckCameraReadyError" xml:space="preserve">
+    <value>初始化失败后检查相机就绪状态时发生错误</value>
+  </data>
+  <data name="BackgroundThreadTimeout" xml:space="preserve">
+    <value>后台线程在超时后未正常终止</value>
+  </data>
+  <data name="TrayTypeNotSelected" xml:space="preserve">
+    <value>未选择托盘类型</value>
+  </data>
+  <data name="BatteryTypeNotSelected" xml:space="preserve">
+    <value>未选择电池类型</value>
+  </data>
+  <data name="ClearAllSelectedBoxesConfirm" xml:space="preserve">
+    <value>确定要清理所有选定框吗？此操作将删除所有ROI选择框。</value>
+  </data>
+  <data name="ConfirmOperationTitle" xml:space="preserve">
+    <value>确认操作</value>
+  </data>
+  <data name="AutoGenerateRoiConfirm" xml:space="preserve">
+    <value>确定要自动生成ROI吗？此操作将覆盖当前所有ROI设置。</value>
+  </data>
+  <data name="AutoSortRoiConfirm" xml:space="preserve">
+    <value>确定要自动排序ROI吗？此操作将根据当前设置的通道顺序重新排列所有ROI。</value>
+  </data>
+  <data name="UnsavedChangesDetected" xml:space="preserve">
+    <value>检测到有未保存的修改，是否保存设置？</value>
+  </data>
+  <data name="SaveConfirmationTitle" xml:space="preserve">
+    <value>保存确认</value>
+  </data>
+  <data name="UnsavedChangesWillBeLost" xml:space="preserve">
+    <value>注意：未保存的修改将丢失！</value>
+  </data>
+  <data name="UsernameCannotBeEmptyPrompt" xml:space="preserve">
+    <value>用户名不能为空</value>
+  </data>
+  <data name="RfCannotBeEmptyPrompt" xml:space="preserve">
+    <value>RF不能为空</value>
+  </data>
+  <data name="SelectTrayToDelete" xml:space="preserve">
+    <value>请选择要删除的托盘</value>
+  </data>
+  <data name="SaveFailed" xml:space="preserve">
+    <value>保存失败: {0}</value>
+  </data>
+  <data name="ReconnectCameraSuccess" xml:space="preserve">
+    <value>重连{0}成功</value>
+  </data>
+  <data name="ReconnectCameraFailure" xml:space="preserve">
+    <value>重连{0}失败: {1}</value>
+  </data>
+  <data name="InvalidValueSaveFailed" xml:space="preserve">
+    <value>有不合法数值，修改失败! 错误信息: {0}</value>
+  </data>
+  <data name="ReallyGiveUp" xml:space="preserve">
+    <value>真的要放弃吗?</value>
+  </data>
+  <data name="GiveUpConfirmation" xml:space="preserve">
+    <value>放弃确认</value>
+  </data>
+  <data name="OperatorLogout" xml:space="preserve">
+    <value>{0} 登出</value>
+  </data>
+  <data name="OperatorLogin" xml:space="preserve">
+    <value>{0} 登录</value>
+  </data>
+  <data name="ScanEndTaskReceived" xml:space="preserve">
+    <value>收到托盘离开任务，准备结束本次扫码流程</value>
+  </data>
+  <data name="ScanEndTaskCompleted" xml:space="preserve">
+    <value>托盘离开任务完成，流程复位</value>
+  </data>
+  <data name="ScanTaskFailedNoBatteryRecipe" xml:space="preserve">
+    <value>扫码任务失败: 未选择电池配方</value>
+  </data>
+  <data name="ScanTaskFailed" xml:space="preserve">
+    <value>扫码任务失败: {0}</value>
+  </data>
+  <data name="WcsAddressBuildFailed" xml:space="preserve">
+    <value>扫码任务失败: 无法根据WCS IP/端口生成BatteryCheck地址</value>
+  </data>
+  <data name="CallingWcsBatteryCheck" xml:space="preserve">
+    <value>调用WCS BatteryCheck, Url={0}, Request={1}</value>
+  </data>
+  <data name="WcsBatteryCheckFailed" xml:space="preserve">
+    <value>WCS BatteryCheck调用失败: Status={0}, Response={1}</value>
+  </data>
+  <data name="WcsBatteryCheckParseFailed" xml:space="preserve">
+    <value>WCS BatteryCheck响应解析失败: {0}</value>
+  </data>
+  <data name="WcsBatteryCheckBusinessFailed" xml:space="preserve">
+    <value>WCS BatteryCheck业务失败: Code={0}, Message={1}</value>
+  </data>
+  <data name="WcsBatteryCheckSucceeded" xml:space="preserve">
+    <value>WCS BatteryCheck成功: {0}</value>
+  </data>
+  <data name="WcsBatteryCheckException" xml:space="preserve">
+    <value>调用WCS BatteryCheck出现异常</value>
+  </data>
+  <data name="CameraInitCompleted" xml:space="preserve">
+    <value>[相机初始化] 完成: 总数={0}, 成功={1}, 失败={2}</value>
+  </data>
+  <data name="CameraReleaseSuccess" xml:space="preserve">
+    <value>相机[{0}]资源释放成功，阶段: {1}</value>
+  </data>
+  <data name="CameraReleaseFailed" xml:space="preserve">
+    <value>相机[{0}]资源释放失败，阶段: {1}，错误: {2}</value>
+  </data>
+  <data name="CameraReconnectManualSuccess" xml:space="preserve">
+    <value>手动重连相机[{0}]成功</value>
+  </data>
+  <data name="CameraReconnectManualFailed" xml:space="preserve">
+    <value>手动重连相机[{0}]失败: {1}</value>
+  </data>
+  <data name="CameraListenerThreadException" xml:space="preserve">
+    <value>相机监听线程异常</value>
+  </data>
+  <data name="CameraConnectSuccess" xml:space="preserve">
+    <value>相机[{0}]连接成功</value>
+  </data>
+  <data name="CameraConnectFailed" xml:space="preserve">
+    <value>相机[{0}]连接失败，错误: {1}</value>
+  </data>
+  <data name="LogExecutingRequest" xml:space="preserve">
+    <value>正在执行: {RequestName}</value>
+  </data>
+  <data name="LogRequestData" xml:space="preserve">
+    <value>请求数据: {Data}</value>
+  </data>
+  <data name="LogResponseData" xml:space="preserve">
+    <value>回复数据: {Data}</value>
+  </data>
+  <data name="LogProcessingRequestError" xml:space="preserve">
+    <value>处理请求发生错误: {Request}</value>
+  </data>
+  <data name="LogReceivedDetectionTask" xml:space="preserve">
+    <value>收到检测任务</value>
+  </data>
+  <data name="LogWriteWarningFailed" xml:space="preserve">
+    <value>写入报警日志失败</value>
+  </data>
+  <data name="LogWriteWarningError" xml:space="preserve">
+    <value>写入报警发生错误 ex: {Error}</value>
+  </data>
+  <data name="LogDetectingImage" xml:space="preserve">
+    <value>检测{ImageIndex}图片</value>
+  </data>
+  <data name="LogRecognitionFinished" xml:space="preserve">
+    <value>识别完毕，待推送</value>
+  </data>
+  <data name="LogPushCompleted" xml:space="preserve">
+    <value>推送完成 获取结果</value>
+  </data>
+  <data name="LogSavingDataFrame" xml:space="preserve">
+    <value>保存数据帧</value>
+  </data>
+  <data name="LogSaveDataFrameError" xml:space="preserve">
+    <value>存数据帧错误</value>
+  </data>
+  <data name="LogClearAndPushNewData" xml:space="preserve">
+    <value>清空数据，推送新数据</value>
+  </data>
+  <data name="LogReturnData" xml:space="preserve">
+    <value>返回数据</value>
+  </data>
+  <data name="LogLightConnectFailed" xml:space="preserve">
+    <value>[光源连接] 失败，Type={Type}, Com={Com}, Baud={Baud}</value>
+  </data>
+  <data name="LogLightGetInstanceFailed" xml:space="preserve">
+    <value>[光源连接] 获取实例失败，Type={Type}, Com={Com}, Guid={Guid}</value>
+  </data>
+  <data name="LogLightConnectSuccess" xml:space="preserve">
+    <value>[光源连接] 成功，Type={Type}, Com={Com}, Guid={Guid}</value>
+  </data>
+  <data name="LogLightInitCompleted" xml:space="preserve">
+    <value>[光源初始化] 完成，成功={SuccessCount}，失败={FailCount}</value>
+  </data>
+  <data name="LogAlgoLoadResult" xml:space="preserve">
+    <value>算法加载结果: {Result}</value>
+  </data>
+  <data name="LogLightInitFailed" xml:space="preserve">
+    <value>光源初始化失败</value>
+  </data>
+  <data name="LogPlcInitTimeout" xml:space="preserve">
+    <value>[PLC初始化] 超时({TimeoutMs}ms)，地址={Address}，后续可手动重试</value>
+  </data>
+  <data name="LogPlcInitCompleted" xml:space="preserve">
+    <value>[PLC初始化] 完成，地址={Address}</value>
+  </data>
+  <data name="LogPlcInitCanceled" xml:space="preserve">
+    <value>[PLC初始化] 已取消，地址={Address}</value>
+  </data>
+  <data name="LogPlcInitFailed" xml:space="preserve">
+    <value>[PLC初始化] 失败，地址={Address}</value>
+  </data>
+  <data name="LogScanEndTaskReceived" xml:space="preserve">
+    <value>收到托盘离开任务，准备结束本次扫码流程</value>
+  </data>
+  <data name="LogScanEndTaskCompleted" xml:space="preserve">
+    <value>托盘离开任务完成，流程复位</value>
+  </data>
+  <data name="LogScanTaskNoBatteryRecipe" xml:space="preserve">
+    <value>扫码任务失败: 未选择电池配方</value>
+  </data>
+  <data name="LogScanTaskFailed" xml:space="preserve">
+    <value>扫码任务失败: {Error}</value>
+  </data>
+  <data name="LogBuildBatteryCheckUrlFailed" xml:space="preserve">
+    <value>扫码任务失败: 无法根据WCS IP/端口生成BatteryCheck地址</value>
+  </data>
+  <data name="LogCallWcsBatteryCheck" xml:space="preserve">
+    <value>调用WCS BatteryCheck, Url={Url}, Request={RequestBody}</value>
+  </data>
+  <data name="LogWcsBatteryCheckFailed" xml:space="preserve">
+    <value>WCS BatteryCheck调用失败: Status={Status}, Response={ResponseBody}</value>
+  </data>
+  <data name="LogWcsBatteryCheckParseFailed" xml:space="preserve">
+    <value>WCS BatteryCheck响应解析失败: {ResponseBody}</value>
+  </data>
+  <data name="LogWcsBatteryCheckBusinessFailed" xml:space="preserve">
+    <value>WCS BatteryCheck业务失败: Code={Code}, Message={Message}</value>
+  </data>
+  <data name="LogWcsBatteryCheckSuccess" xml:space="preserve">
+    <value>WCS BatteryCheck成功: {ResponseBody}</value>
+  </data>
+  <data name="LogWcsBatteryCheckException" xml:space="preserve">
+    <value>调用WCS BatteryCheck出现异常</value>
+  </data>
+  <data name="LogCameraInitCompleted" xml:space="preserve">
+    <value>[相机初始化] 完成: 总数={TotalCount}, 成功={SuccessCount}, 失败={FailCount}</value>
+  </data>
+  <data name="LogCameraReleaseSuccess" xml:space="preserve">
+    <value>相机[{CameraIndex}]资源释放成功，阶段: {Stage}</value>
+  </data>
+  <data name="LogCameraReleaseFailed" xml:space="preserve">
+    <value>相机[{CameraIndex}]资源释放失败，阶段: {Stage}，错误: {Error}</value>
+  </data>
+  <data name="LogManualReconnectSuccess" xml:space="preserve">
+    <value>手动重连相机[{CameraIndex}]成功</value>
+  </data>
+  <data name="LogManualReconnectFailed" xml:space="preserve">
+    <value>手动重连相机[{CameraIndex}]失败: {Error}</value>
+  </data>
+  <data name="LogCameraListenerException" xml:space="preserve">
+    <value>相机监听线程异常</value>
+  </data>
+  <data name="LogCameraConnectSuccess" xml:space="preserve">
+    <value>相机[{CameraIndex}]连接成功</value>
+  </data>
+  <data name="LogCameraConnectFailed" xml:space="preserve">
+    <value>相机[{CameraIndex}]连接失败，错误: {Error}</value>
+  </data>
+  <data name="LogOperatorLogout" xml:space="preserve">
+    <value>{UserName} 登出</value>
+  </data>
+  <data name="LogOperatorLogin" xml:space="preserve">
+    <value>{UserName} 登录</value>
+  </data>
+  <data name="LogSystemInitFailed" xml:space="preserve">
+    <value>系统初始化失败,请逐一检查相机、光源、PLC、WCS连接状态</value>
+  </data>
+  <data name="LogSystemInitPartialFailed" xml:space="preserve">
+    <value>系统初始化部分失败，但相机模块已就绪，进入部分可用状态</value>
+  </data>
+  <data name="LogCheckCameraReadyAfterInitFailed" xml:space="preserve">
+    <value>初始化失败后检查相机就绪状态时发生错误</value>
+  </data>
+  <data name="LogBackgroundThreadTimeout" xml:space="preserve">
+    <value>后台线程在超时后未正常终止</value>
+  </data>
+  <data name="LogAttemptToDisplayNullTray" xml:space="preserve">
+    <value>试图显示null托盘</value>
+  </data>
+  <data name="LogResult" xml:space="preserve">
+    <value>结果: {Result}</value>
+  </data>
+  <data name="LogAddPallet" xml:space="preserve">
+    <value>添加托盘</value>
+  </data>
+  <data name="LogDeletePallet" xml:space="preserve">
+    <value>删除托盘{PalletType}</value>
+  </data>
+  <data name="LogAffectedRows" xml:space="preserve">
+    <value>影响{Count}行</value>
   </data>
 </root>

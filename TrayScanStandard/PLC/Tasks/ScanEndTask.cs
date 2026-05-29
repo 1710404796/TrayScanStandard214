@@ -17,13 +17,13 @@ namespace TrayScanStandard.PLC.Tasks
 
         public override Task<bool> DoSth()
         {
-            Logger?.LogInformation("收到托盘离开任务，准备结束本次扫码流程");
+            Logger?.LogInformation(Loc.Get("LogScanEndTaskReceived"));
             return Task.FromResult(true);
         }
 
         protected override Task<bool> CleanData()
         {
-            Logger?.LogInformation("托盘离开任务完成，流程复位");
+            Logger?.LogInformation(Loc.Get("LogScanEndTaskCompleted"));
             return Task.FromResult(true);
         }
     }

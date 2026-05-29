@@ -416,7 +416,7 @@ namespace TrayScanStandard.View
         /// <param name="e"></param>
         private void ClearAllBoxes_Click(object sender, RoutedEventArgs e)
         {
-            var result = MessageBox.Show("确定要清理所有选定框吗？此操作将删除所有ROI选择框。", "确认操作", MessageBoxButton.YesNo, MessageBoxImage.Question);
+            var result = MessageBox.Show(Loc.Get("ClearAllSelectedBoxesConfirm"), Loc.Get("ConfirmOperationTitle"), MessageBoxButton.YesNo, MessageBoxImage.Question);
             if (result != MessageBoxResult.Yes)
             {
                 return;
@@ -456,9 +456,9 @@ namespace TrayScanStandard.View
             // 检查是否有未保存的修改
             if (ViewModel.HasUnsavedChanges)
             {
-                var result = MessageBox.Show(
-                    "检测到有未保存的修改，是否保存设置？", 
-                    "保存确认", 
+            var result = MessageBox.Show(
+                    Loc.Get("UnsavedChangesDetected"), 
+                    Loc.Get("SaveConfirmationTitle"), 
                     MessageBoxButton.YesNoCancel, 
                     MessageBoxImage.Question);
                 
@@ -472,8 +472,8 @@ namespace TrayScanStandard.View
                     // 用户取消，这里我们只能记录，因为Unloaded事件无法阻止页面切换
                     // 但我们可以提醒用户修改已丢失
                     MessageBox.Show(
-                        "注意：未保存的修改将丢失！", 
-                        "提示", 
+                        Loc.Get("UnsavedChangesWillBeLost"), 
+                        Loc.Get("Prompt"), 
                         MessageBoxButton.OK, 
                         MessageBoxImage.Warning);
                 }
@@ -518,7 +518,7 @@ namespace TrayScanStandard.View
         /// <param name="e"></param>
         private async void AutoRoi_Click(object sender, RoutedEventArgs e)
         {
-            var result = MessageBox.Show("确定要自动生成ROI吗？此操作将覆盖当前所有ROI设置。", "确认操作", MessageBoxButton.YesNo, MessageBoxImage.Question);
+            var result = MessageBox.Show(Loc.Get("AutoGenerateRoiConfirm"), Loc.Get("ConfirmOperationTitle"), MessageBoxButton.YesNo, MessageBoxImage.Question);
             if (result != MessageBoxResult.Yes)
             {
                 return;
@@ -534,7 +534,7 @@ namespace TrayScanStandard.View
         /// <param name="e"></param>
         private async void SortRoi_Click(object sender, RoutedEventArgs e)
         {
-            var result = MessageBox.Show("确定要自动排序ROI吗？此操作将根据当前设置的通道顺序重新排列所有ROI。", "确认操作", MessageBoxButton.YesNo, MessageBoxImage.Question);
+            var result = MessageBox.Show(Loc.Get("AutoSortRoiConfirm"), Loc.Get("ConfirmOperationTitle"), MessageBoxButton.YesNo, MessageBoxImage.Question);
             if (result != MessageBoxResult.Yes)
             {
                 return;

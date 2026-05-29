@@ -4,150 +4,116 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:TrayScanStandard.View"
+      xmlns:i18n="clr-namespace:TrayScanStandard"
       xmlns:model="clr-namespace:TrayScanStandard.Data.Models" 
       xmlns:czpallet="clr-namespace:TrayScanStandard.View.CZPallet"
       mc:Ignorable="d" 
       d:DataContext="{d:DesignInstance Type=local:ImageDisplayView}"
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="电芯条码显示">
+      Title="{i18n:Loc Key=NavigationBarcodeDisplay}">
 
-    <Grid>
+    <Grid Margin="20">
 
         <Grid.RowDefinitions>
-            <RowDefinition Height="50px"></RowDefinition>
-            <RowDefinition Height="50px"></RowDefinition>
-            <RowDefinition Height="{Binding ElementName=zqd, Path=Height}"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
             <RowDefinition Height="5*"></RowDefinition>
         </Grid.RowDefinitions>
 
-        <StackPanel Orientation="Horizontal">
+        <StackPanel Orientation="Vertical">
+            <TextBlock Text="{i18n:Loc Key=NavigationBarcodeDisplay}"
+                       FontSize="24"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,16"
+                       Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"/>
 
-            <Button Width="150" 
-                    Margin="5"
-                    Command="{Binding ViewModel.RefreshCommand}">
-                刷新(同步档位数据)
-            </Button>
+            <WrapPanel>
+                <StackPanel Margin="0,0,12,12">
+                    <TextBlock Margin="0,0,0,6"
+                               Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}">
+                        <Run Text="{i18n:Loc Key=ProductModel}" />
+                    </TextBlock>
 
-            <Button Width="150" 
-                    Margin="5"
-                    Foreground="Red"
-                    Command="{Binding ViewModel.ResetCommand}">
-                重置此面板
-            </Button>
+                    <ComboBox Width="160"
+                              Height="32"
+                              SelectionChanged="ComboBox_SelectionChanged"
+                              SelectedItem="{Binding ViewModel.SelectBatteryInfo}"
+                              ItemsSource="{Binding ViewModel.BatteryInfos}">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate DataType="{x:Type model:BatteryTypeInfo}">
+                                <TextBlock Text="{Binding TypeName}"></TextBlock>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                </StackPanel>
 
-            <Border Width="10" 
-                    Margin="10,0,0,3"
-                    BorderThickness="2"
-                    Height="10" 
-                    BorderBrush="Green"/>
+                <StackPanel Margin="0,0,12,0">
+                    <!--<TextBlock Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}">
+          扫码: 
+     </TextBlock>-->
+                    <Button Width="150"
+                             Height="34"
+                             Margin="0,10,0,0"
+                             IsEnabled="{Binding ViewModel.IsFree}"
+                             x:Name="DelectBtn"
+                             Click="DelectBtn_Click">
+                        <Run Text="{i18n:Loc Key=ScanButton}" />
+                    </Button>
+                </StackPanel>
 
-            <TextBlock Margin="5,15,0,0"
-                       Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}">
-                       正常
-            </TextBlock>
+                <Button Width="150" 
+                        Height="34"
+                        Margin="0,0,12,12"
+                        Command="{Binding ViewModel.RefreshCommand}">
+                    <Run Text="{i18n:Loc Key=RefreshSyncLevels}" />
+                </Button>
 
-            <!--<CheckBox IsChecked="{Binding ViewModel.Yy280Code}">280亚银标签</CheckBox>-->
-            <!--<Button Width="150" 
-        Margin="5"
-        Command="{Binding ViewModel.ChangeImageCommand}">
-                换图
-            </Button>-->
+                <Button Width="150" 
+                        Height="34"
+                        Margin="0,0,16,12"
+                        Foreground="Red"
+                        Command="{Binding ViewModel.ResetCommand}">
+                    <Run Text="{i18n:Loc Key=ResetPanel}" />
+                </Button>
 
+                <Border Width="10" 
+                        Height="10"
+                        Margin="10,0,0,3"
+                        BorderThickness="2"
+                        BorderBrush="Green"/>
+
+                <TextBlock Margin="0,23,0,0"
+                           Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}">
+                    <Run Text="{i18n:Loc Key=NormalStatus}" />
+                </TextBlock>
+            </WrapPanel>
         </StackPanel>
-        <!--<StackPanel Grid.Row="1" Orientation="Horizontal" VerticalAlignment="Center">
-            <Border Width="10" 
-                    Margin="10,0,0,0"
-                    BorderThickness="2"
-                    Height="10" BorderBrush="Green"></Border>
-            <TextBlock
-                Margin="5,0,0,0"
-                    Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}">
-                
-                
-                正常
-            </TextBlock>
 
-        </StackPanel>-->
-
-
-        <WrapPanel Grid.Row="1" Name="zqd">
-            <StackPanel Margin="5,15,0,0">
-                <TextBlock Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}">
-                    产品型号：
-                </TextBlock>
-
-                <!--<ComboBox Width="150" 
-                           SelectedItem="{Binding ViewModel.SelectProModel, UpdateSourceTrigger=PropertyChanged}" 
-                           SelectionChanged="Selector_OnSelectionChanged" 
-                           ItemsSource="{Binding ViewModel.ProModels}"> 
-                 
-                 </ComboBox>-->
-            </StackPanel>
-
-            <StackPanel Margin="5">
-                <ComboBox Width="150"
-                          SelectionChanged="ComboBox_SelectionChanged"
-                          SelectedItem="{Binding ViewModel.SelectBatteryInfo}"
-                          ItemsSource="{Binding ViewModel.BatteryInfos}">
-                    <ComboBox.ItemTemplate>
-                        <DataTemplate DataType="{x:Type model:BatteryTypeInfo}">
-                            <TextBlock Text="{Binding TypeName}"></TextBlock>
-                        </DataTemplate>
-                    </ComboBox.ItemTemplate>
-                </ComboBox>
-            </StackPanel>
-
-            <StackPanel Margin="5">
-                <!--<TextBlock Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}">
-                     扫码: 
-                </TextBlock>-->
-                <Button Width="150"
-                        IsEnabled="{Binding ViewModel.IsFree}"
-                        x:Name="DelectBtn"
-                        Click="DelectBtn_Click">
-                    扫码
-                </Button>
-            </StackPanel>
-
-
-            <!--<StackPanel
-                Margin="5">
-                <TextBlock
-                    Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}">
-                    -->
-            <!-- 提交: -->
-            <!--
-                </TextBlock>
-                <Button Width="150" Name="Upload"
-                        IsEnabled="{Binding ViewModel.IsFree}"
-
-                        Command="{Binding ViewModel.UploadDataCommand}">
-                    提交
-                </Button>
-            </StackPanel>-->
-
-
-        </WrapPanel>
-        <Grid Grid.Row="3">
+        <Grid Grid.Row="2">
 
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="19*"/>
                 <ColumnDefinition Width="581*"/>
             </Grid.ColumnDefinitions>
 
-            <TabControl Grid.ColumnSpan="2" >
+            <Border Grid.ColumnSpan="2"
+                    Padding="10"
+                    CornerRadius="10"
+                    Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
+                <TabControl>
 
-                <TabItem Header="虚拟界面">
-                    <ScrollViewer HorizontalScrollBarVisibility="Auto">
-                        <Viewbox  Width="1146">
-                            <czpallet:PalletView ClickAvaliable="False" x:Name="palletv">
+                    <TabItem Header="{i18n:Loc Key=VirtualView}">
+                        <ScrollViewer HorizontalScrollBarVisibility="Auto">
+                            <Viewbox  Width="1146">
+                                <czpallet:PalletView ClickAvaliable="False" x:Name="palletv">
 
-                            </czpallet:PalletView>
-                        </Viewbox>
-                        <!--<StackPanel Orientation="Vertical" Name="Pallet"> </StackPanel>-->
-                    </ScrollViewer>
-                </TabItem>
-            </TabControl>
+                                </czpallet:PalletView>
+                            </Viewbox>
+                            <!--<StackPanel Orientation="Vertical" Name="Pallet"> </StackPanel>-->
+                        </ScrollViewer>
+                    </TabItem>
+                </TabControl>
+            </Border>
 
         </Grid>
 

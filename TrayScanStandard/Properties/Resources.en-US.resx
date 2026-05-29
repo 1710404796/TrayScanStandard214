@@ -132,6 +132,12 @@
   <data name="CurrentOperator" xml:space="preserve">
     <value>CurrentOperator:</value>
   </data>
+  <data name="LanguageChinese" xml:space="preserve">
+    <value>Chinese</value>
+  </data>
+  <data name="LanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
   <data name="Logout" xml:space="preserve">
     <value>Logout</value>
   </data>
@@ -567,203 +573,188 @@
   <data name="AddUserInformation" xml:space="preserve">
     <value>AddUserInformation</value>
   </data>
-	<data name="I currently do not have this permission" xml:space="preserve">
-    <value>I currently do not have this permission</value>
-  </data>
-	<data name="Add" xml:space="preserve">
-    <value>Add</value>
-  </data>
-	<data name="ApplyForFakeBatteries" xml:space="preserve">
-    <value>Apply for fake batteries</value>
-  </data>
-	<data name="Check" xml:space="preserve">
-    <value>Check</value>
-  </data>
-	<data name="DisassemblyLog" xml:space="preserve">
-    <value>DisassemblyLog</value>
-  </data>
-	<data name="DeriveCVS" xml:space="preserve">
-    <value>DeriveCVS</value>
-  </data>
-	<data name="SaveAndReset" xml:space="preserve">
-    <value>Save and Reset</value>
-  </data>
-	<data name="WCSStatus" xml:space="preserve">
-    <value>WCS Status</value>
-  </data>
-	<data name="FakeCoreRule" xml:space="preserve">
-    <value>Fake core rule</value>
-  </data>
-	<data name="OrdinaryPointCoreRule" xml:space="preserve">
-    <value>Ordinary point core rule</value>
-  </data>
-	<data name="Online" xml:space="preserve">
-    <value>Online</value>
-  </data>
-	<data name="Offline" xml:space="preserve">
-    <value>Offline</value>
-  </data>
-	<data name="ICurrentlyDoNotHavePermissionToAccessThisPage" xml:space="preserve">
-    <value>I currently do not have permission to access this page!</value>
-  </data>
-	<data name="ThereIsNoSuchAddressAvailable" xml:space="preserve">
-    <value>There is no such address available</value>
-  </data>
-	<data name="CellBarcodeAndlocalComparison" xml:space="preserve">
-    <value>CellBarcodeAndlocalComparison!</value>
-  </data>
-	<data name="ThisProgramCanOnlyRunOneInstanceAtATime" xml:space="preserve">
-    <value>This program can only run one instance at a time!</value>
-  </data>
-	<data name="GroupTime" xml:space="preserve">
-    <value>Group time</value>
-  </data>
-	<data name="NumberOfBatteries" xml:space="preserve">
-    <value>Number of batteries</value>
-  </data>
-	<data name="BatteryBarcode" xml:space="preserve">
-    <value>Battery barcode</value>
-  </data>
-	<data name="ThereisMaterial" xml:space="preserve">
-    <value>ThereisMaterial</value>
-  </data>
-	<data name="ItemNumber" xml:space="preserve">
-    <value>Item number:</value>
-  </data>
-	<data name="NoUserWithTheSpecifiedIDWasFound" xml:space="preserve">
-    <value>No user with the specified ID was found</value>
-  </data>
-	<data name="PrepareToObtainTheTray" xml:space="preserve">
-    <value>Prepare to obtain the tray</value>
-  </data>
-	<data name="ReportTheDisassemblyDiskInterface" xml:space="preserve">
-    <value>Report the disassembly disk interface</value>
-  </data>
-	<data name="SkipOneGrabAndLeaveItEmpty" xml:space="preserve">
-    <value>Skip one grab and leave it empty</value>
-  </data>
-	<data name="clampingJaw" xml:space="preserve">
-    <value>Clamping jaw:</value>
-  </data>
-	<data name="logOn" xml:space="preserve">
-    <value>log on</value>
-  </data>
-	<data name="UnknownBatteryCellGrade" xml:space="preserve">
-    <value>Unknown battery cell grade</value>
-  </data>
-	<data name="AnErrorOccurredInTheGroupDiskLog" xml:space="preserve">
-    <value>An error occurred in the group disk log:</value>
-  </data>
-	<data name="InconsistentBarcodeVerificationReturned" xml:space="preserve">
-    <value>Inconsistent barcode verification returned!</value>
-  </data>
-	<data name="PleaseCheckTheLogs" xml:space="preserve">
-    <value>Please check the logs</value>
-  </data>
-	<data name="AbnormalStatusOfSchedulingEquipment" xml:space="preserve">
-    <value>Abnormal status of scheduling equipment</value>
-  </data>
-	<data name="AttemptToObtainTable" xml:space="preserve">
-    <value>Attempt to obtain table</value>
-  </data>
-	<data name="OpcTableNotSet" xml:space="preserve">
-    <value>OpcTable not set</value>
-  </data>
-	<data name="PLCTaskServiceNotConnected" xml:space="preserve">
-    <value>PLCTaskService not connected</value>
-  </data>
-	<data name="ReadDB500" xml:space="preserve">
-    <value>Read DB500</value>
-  </data>
-	<data name="OpenReading" xml:space="preserve">
-    <value>Open Reading</value>
-  </data>
-	<data name="TheBarcodeScannerDoesNotExist" xml:space="preserve">
-    <value>The barcode scanner does not exist</value>
-  </data>
-	<data name="AnErrorOccurredWhileProcessingTheRequest" xml:space="preserve">
-    <value>An error occurred while processing the request:</value>
-  </data>
-	<data name="TrayNotObtained" xml:space="preserve">
-    <value>Tray not obtained</value>
-  </data>
-	<data name="PLCDataVerification" xml:space="preserve">
-    <value>PLC data verification</value>
-  </data>
-	<data name="WCSReturnsDataVerification" xml:space="preserve">
-    <value>WCS returns data verification</value>
-  </data>
-	<data name="RequestStatus" xml:space="preserve">
-    <value>Request status:</value>
-  </data>
-	<data name="TheUsernameCannotBeEmpty" xml:space="preserve">
-    <value>The username cannot be empty</value>
-  </data>
-	<data name="RFCannotBeEmpty" xml:space="preserve">
-    <value>RF cannot be empty</value>
-  </data>
-	<data name="AddedSuccessfully" xml:space="preserve">
-    <value>Added successfully</value>
-  </data>
-	<data name="DeleteSuccessfully" xml:space="preserve">
-    <value>Delete successfully</value>
-  </data>
-	<data name="AddRuleName" xml:space="preserve">
-    <value>Add rule name</value>
-  </data>
-	<data name="ComparedToRegularExpressions" xml:space="preserve">
-    <value>Compared to regular expressions</value>
-  </data>
-	<data name="DoYouReallyHaveToGiveUp" xml:space="preserve">
-    <value>Do you really have to give up?</value>
-  </data>
-	<data name="AbandoningConfirmation" xml:space="preserve">
-    <value>Abandoning confirmation</value>
-  </data>
-	<data name="DoYouWantToStartTheManualDiskBindingProcess" xml:space="preserve">
-    <value>Do you want to start the manual disk binding process</value>
-  </data>
-	<data name="GroupConfirmation" xml:space="preserve">
-    <value>Group confirmation</value>
-  </data>
-	<data name="ConfirmToClearThis" xml:space="preserve">
-    <value>Confirm to clear this</value>
-  </data>
-	<data name="DoYouRemember" xml:space="preserve">
-    <value>Do you remember?</value>
-  </data>
-	<data name="WriteConfirmation" xml:space="preserve">
-    <value>Write confirmation</value>
-  </data>
-	<data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
-    <value>Are you sure to force barcode writing?</value>
-  </data>
-	<data name="PLCMonitoringProblem" xml:space="preserve">
-    <value>PLC monitoring problem</value>
-  </data>
-	<data name="Error" xml:space="preserve">
-    <value>Error:</value>
-  </data>
-	<data name="AddUserInformation" xml:space="preserve">
-    <value>AddUserInformation</value>
-  </data>
-	<data name="PermissionsSetting" xml:space="preserve">
-    <value>PermissionsSetting</value>
-  </data>
-  <data name="PermissionsSetting" xml:space="preserve">
-    <value>Permissions Setting</value>
-  </data>
   <data name="I currently do not have this permission" xml:space="preserve">
     <value>I currently do not have this permission</value>
   </data>
-  <data name="LoginFailed" xml:space="preserve">
-    <value>LoginFailed</value>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="ApplyForFakeBatteries" xml:space="preserve">
+    <value>Apply for fake batteries</value>
+  </data>
+  <data name="Check" xml:space="preserve">
+    <value>Check</value>
+  </data>
+  <data name="DisassemblyLog" xml:space="preserve">
+    <value>DisassemblyLog</value>
+  </data>
+  <data name="DeriveCVS" xml:space="preserve">
+    <value>DeriveCVS</value>
+  </data>
+  <data name="SaveAndReset" xml:space="preserve">
+    <value>Save and Reset</value>
+  </data>
+  <data name="WCSStatus" xml:space="preserve">
+    <value>WCS Status</value>
+  </data>
+  <data name="FakeCoreRule" xml:space="preserve">
+    <value>Fake core rule</value>
+  </data>
+  <data name="OrdinaryPointCoreRule" xml:space="preserve">
+    <value>Ordinary point core rule</value>
   </data>
   <data name="Online" xml:space="preserve">
     <value>Online</value>
   </data>
   <data name="Offline" xml:space="preserve">
     <value>Offline</value>
+  </data>
+  <data name="ICurrentlyDoNotHavePermissionToAccessThisPage" xml:space="preserve">
+    <value>I currently do not have permission to access this page!</value>
+  </data>
+  <data name="ThereIsNoSuchAddressAvailable" xml:space="preserve">
+    <value>There is no such address available</value>
+  </data>
+  <data name="CellBarcodeAndlocalComparison" xml:space="preserve">
+    <value>CellBarcodeAndlocalComparison!</value>
+  </data>
+  <data name="ThisProgramCanOnlyRunOneInstanceAtATime" xml:space="preserve">
+    <value>This program can only run one instance at a time!</value>
+  </data>
+  <data name="GroupTime" xml:space="preserve">
+    <value>Group time</value>
+  </data>
+  <data name="NumberOfBatteries" xml:space="preserve">
+    <value>Number of batteries</value>
+  </data>
+  <data name="BatteryBarcode" xml:space="preserve">
+    <value>Battery barcode</value>
+  </data>
+  <data name="ThereisMaterial" xml:space="preserve">
+    <value>ThereisMaterial</value>
+  </data>
+  <data name="ItemNumber" xml:space="preserve">
+    <value>Item number:</value>
+  </data>
+  <data name="NoUserWithTheSpecifiedIDWasFound" xml:space="preserve">
+    <value>No user with the specified ID was found</value>
+  </data>
+  <data name="PrepareToObtainTheTray" xml:space="preserve">
+    <value>Prepare to obtain the tray</value>
+  </data>
+  <data name="ReportTheDisassemblyDiskInterface" xml:space="preserve">
+    <value>Report the disassembly disk interface</value>
+  </data>
+  <data name="SkipOneGrabAndLeaveItEmpty" xml:space="preserve">
+    <value>Skip one grab and leave it empty</value>
+  </data>
+  <data name="clampingJaw" xml:space="preserve">
+    <value>Clamping jaw:</value>
+  </data>
+  <data name="logOn" xml:space="preserve">
+    <value>log on</value>
+  </data>
+  <data name="UnknownBatteryCellGrade" xml:space="preserve">
+    <value>Unknown battery cell grade</value>
+  </data>
+  <data name="AnErrorOccurredInTheGroupDiskLog" xml:space="preserve">
+    <value>An error occurred in the group disk log:</value>
+  </data>
+  <data name="InconsistentBarcodeVerificationReturned" xml:space="preserve">
+    <value>Inconsistent barcode verification returned!</value>
+  </data>
+  <data name="PleaseCheckTheLogs" xml:space="preserve">
+    <value>Please check the logs</value>
+  </data>
+  <data name="AbnormalStatusOfSchedulingEquipment" xml:space="preserve">
+    <value>Abnormal status of scheduling equipment</value>
+  </data>
+  <data name="AttemptToObtainTable" xml:space="preserve">
+    <value>Attempt to obtain table</value>
+  </data>
+  <data name="OpcTableNotSet" xml:space="preserve">
+    <value>OpcTable not set</value>
+  </data>
+  <data name="PLCTaskServiceNotConnected" xml:space="preserve">
+    <value>PLCTaskService not connected</value>
+  </data>
+  <data name="ReadDB500" xml:space="preserve">
+    <value>Read DB500</value>
+  </data>
+  <data name="OpenReading" xml:space="preserve">
+    <value>Open Reading</value>
+  </data>
+  <data name="TheBarcodeScannerDoesNotExist" xml:space="preserve">
+    <value>The barcode scanner does not exist</value>
+  </data>
+  <data name="AnErrorOccurredWhileProcessingTheRequest" xml:space="preserve">
+    <value>An error occurred while processing the request:</value>
+  </data>
+  <data name="TrayNotObtained" xml:space="preserve">
+    <value>Tray not obtained</value>
+  </data>
+  <data name="PLCDataVerification" xml:space="preserve">
+    <value>PLC data verification</value>
+  </data>
+  <data name="WCSReturnsDataVerification" xml:space="preserve">
+    <value>WCS returns data verification</value>
+  </data>
+  <data name="RequestStatus" xml:space="preserve">
+    <value>Request status:</value>
+  </data>
+  <data name="TheUsernameCannotBeEmpty" xml:space="preserve">
+    <value>TheUsernameCannotBeEmpty</value>
+  </data>
+  <data name="RFCannotBeEmpty" xml:space="preserve">
+    <value>RFCannotBeEmpty</value>
+  </data>
+  <data name="AddedSuccessfully" xml:space="preserve">
+    <value>Added successfully</value>
+  </data>
+  <data name="DeleteSuccessfully" xml:space="preserve">
+    <value>Delete successfully</value>
+  </data>
+  <data name="AddRuleName" xml:space="preserve">
+    <value>Add rule name</value>
+  </data>
+  <data name="ComparedToRegularExpressions" xml:space="preserve">
+    <value>Compared to regular expressions</value>
+  </data>
+  <data name="DoYouReallyHaveToGiveUp" xml:space="preserve">
+    <value>Do you really have to give up?</value>
+  </data>
+  <data name="AbandoningConfirmation" xml:space="preserve">
+    <value>Abandoning confirmation</value>
+  </data>
+  <data name="DoYouWantToStartTheManualDiskBindingProcess" xml:space="preserve">
+    <value>Do you want to start the manual disk binding process</value>
+  </data>
+  <data name="GroupConfirmation" xml:space="preserve">
+    <value>Group confirmation</value>
+  </data>
+  <data name="ConfirmToClearThis" xml:space="preserve">
+    <value>Confirm to clear this</value>
+  </data>
+  <data name="DoYouRemember" xml:space="preserve">
+    <value>Do you remember</value>
+  </data>
+  <data name="WriteConfirmation" xml:space="preserve">
+    <value>Write confirmation</value>
+  </data>
+  <data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
+    <value>AreYouSureToForceBarcodeWriting?</value>
+  </data>
+  <data name="PLCMonitoringProblem" xml:space="preserve">
+    <value>PLC monitoring problem</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Error:</value>
+  </data>
+  <data name="PermissionsSetting" xml:space="preserve">
+    <value>Permissions Setting</value>
+  </data>
+  <data name="LoginFailed" xml:space="preserve">
+    <value>LoginFailed</value>
   </data>
   <data name="ScannerInterface" xml:space="preserve">
     <value>ScannerInterface</value>
@@ -809,6 +800,21 @@
   </data>
   <data name="WCSLog" xml:space="preserve">
     <value>WCS Log</value>
+  </data>
+  <data name="NavigationBarcodeDisplay" xml:space="preserve">
+    <value>Cell Barcode Display</value>
+  </data>
+  <data name="NavigationCameraManagement" xml:space="preserve">
+    <value>Camera Management</value>
+  </data>
+  <data name="NavigationLightManagement" xml:space="preserve">
+    <value>Light Management</value>
+  </data>
+  <data name="NavigationScanLog" xml:space="preserve">
+    <value>Scan Log</value>
+  </data>
+  <data name="NavigationUserManagement" xml:space="preserve">
+    <value>User Management</value>
   </data>
   <data name="PLCIP Address" xml:space="preserve">
     <value>PLCIP Address</value>
@@ -879,24 +885,6 @@
   <data name="AbandoningDetermination" xml:space="preserve">
     <value>AbandoningDetermination</value>
   </data>
-  <data name="TheUsernameCannotBeEmpty" xml:space="preserve">
-    <value>TheUsernameCannotBeEmpty</value>
-  </data>
-  <data name="RFCannotBeEmpty" xml:space="preserve">
-    <value>RFCannotBeEmpty</value>
-  </data>
-  <data name="AreYouSureToForceBarcodeWriting" xml:space="preserve">
-    <value>AreYouSureToForceBarcodeWriting?</value>
-  </data>
-  <data name="WriteConfirmation" xml:space="preserve">
-    <value>Write confirmation</value>
-  </data>
-  <data name="ConfirmToClearThis" xml:space="preserve">
-    <value>Confirm to clear this</value>
-  </data>
-  <data name="DoYouRemember" xml:space="preserve">
-    <value>Do you remember</value>
-  </data>
   <data name="PleaseSelectTheTrayToDelete" xml:space="preserve">
     <value>Please select the tray to delete</value>
   </data>
@@ -966,4 +954,188 @@
   <data name="Fail" xml:space="preserve">
     <value>Fail</value>
   </data>
+  <data name="DisplayItems" xml:space="preserve"><value>Display Items</value></data>
+  <data name="ExportAll" xml:space="preserve"><value>Export All</value></data>
+  <data name="SelectItem" xml:space="preserve"><value>Select</value></data>
+  <data name="ScanTime" xml:space="preserve"><value>Scan Time</value></data>
+  <data name="RecognizedBarcodeCount" xml:space="preserve"><value>Recognized Barcode Count</value></data>
+  <data name="TrayInfo" xml:space="preserve"><value>Tray Info</value></data>
+  <data name="TrayContent" xml:space="preserve"><value>Tray Content</value></data>
+  <data name="PowerSettingPageTitle" xml:space="preserve"><value>Permission Settings</value></data>
+  <data name="CameraView" xml:space="preserve"><value>Camera View</value></data>
+  <data name="CaptureAll" xml:space="preserve"><value>Capture All</value></data>
+  <data name="ClearDebugData" xml:space="preserve"><value>Clear Debug Data</value></data>
+  <data name="ProductModelFilter" xml:space="preserve"><value>Product Model Filter:</value></data>
+  <data name="CameraSettings" xml:space="preserve"><value>Camera Settings</value></data>
+  <data name="CameraType" xml:space="preserve"><value>Camera Type</value></data>
+  <data name="ConnectionType" xml:space="preserve"><value>Connection Type</value></data>
+  <data name="ConnectionValue" xml:space="preserve"><value>Connection Value</value></data>
+  <data name="BackupExposure" xml:space="preserve"><value>Backup Exposure</value></data>
+  <data name="BatteryScheme" xml:space="preserve"><value>Battery Scheme:</value></data>
+  <data name="DebugExposure" xml:space="preserve"><value>Debug Exposure:</value></data>
+  <data name="CaptureButton" xml:space="preserve"><value>Capture</value></data>
+  <data name="DetectButton" xml:space="preserve"><value>Detect</value></data>
+  <data name="AutoRoi" xml:space="preserve"><value>Auto ROI</value></data>
+  <data name="AutoRoiPadding" xml:space="preserve"><value>Auto ROI Padding (px):</value></data>
+  <data name="AutoSortRoi" xml:space="preserve"><value>Auto Sort ROI</value></data>
+  <data name="BatchSize" xml:space="preserve"><value>Batch Size:</value></data>
+  <data name="WidthLabel" xml:space="preserve"><value>Width:</value></data>
+  <data name="HeightLabel" xml:space="preserve"><value>Height:</value></data>
+  <data name="TopLabel" xml:space="preserve"><value>Top:</value></data>
+  <data name="LeftLabel" xml:space="preserve"><value>Left:</value></data>
+  <data name="WidthShortLabel" xml:space="preserve"><value>W:</value></data>
+  <data name="HeightShortLabel" xml:space="preserve"><value>H:</value></data>
+  <data name="ChannelLabel" xml:space="preserve"><value>Channel:</value></data>
+  <data name="ApplyToAllBorders" xml:space="preserve"><value>Apply to All Borders</value></data>
+  <data name="DeleteSelectedBox" xml:space="preserve"><value>Delete Selected Box</value></data>
+  <data name="ClearAllSelectedBoxes" xml:space="preserve"><value>Clear All Selected Boxes</value></data>
+  <data name="RefreshSyncLevels" xml:space="preserve"><value>Refresh (Sync Level Data)</value></data>
+  <data name="ResetPanel" xml:space="preserve"><value>Reset This Panel</value></data>
+  <data name="NormalStatus" xml:space="preserve"><value>Normal</value></data>
+  <data name="ProductModel" xml:space="preserve"><value>Product Model:</value></data>
+  <data name="ScanButton" xml:space="preserve"><value>Scan</value></data>
+  <data name="VirtualView" xml:space="preserve"><value>Virtual View</value></data>
+  <data name="LightManagerTitle" xml:space="preserve"><value>Light Manager</value></data>
+  <data name="LightManagerConfig" xml:space="preserve"><value>Light Configuration</value></data>
+  <data name="ComPort" xml:space="preserve"><value>COM Port</value></data>
+  <data name="LightValuesCommaSeparated" xml:space="preserve"><value>Light Values (comma-separated)</value></data>
+  <data name="AddNewLight" xml:space="preserve"><value>Add New Light</value></data>
+  <data name="EditSelectedLight" xml:space="preserve"><value>Edit Selected Light</value></data>
+  <data name="LightSelection" xml:space="preserve"><value>Light Type:</value></data>
+  <data name="RefreshButton" xml:space="preserve"><value>Refresh</value></data>
+  <data name="LightValue" xml:space="preserve"><value>Light Value:</value></data>
+  <data name="CommaSeparatedHint" xml:space="preserve"><value>Separate multiple values with commas (for example: 100,120,150)</value></data>
+  <data name="AddLight" xml:space="preserve"><value>Add Light</value></data>
+  <data name="SaveChangesButton" xml:space="preserve"><value>Save Changes</value></data>
+  <data name="DeleteLight" xml:space="preserve"><value>Delete Light</value></data>
+  <data name="WcsIpPort" xml:space="preserve"><value>WCS IP:Port</value></data>
+  <data name="PlcIpAddressLine" xml:space="preserve"><value>Line PLC IP Address</value></data>
+  <data name="CameraCountLabel" xml:space="preserve"><value>Camera Count</value></data>
+  <data name="SystemCodeLabel" xml:space="preserve"><value>System Code</value></data>
+  <data name="HouseCodeLabel" xml:space="preserve"><value>House Code</value></data>
+  <data name="DeviceCodeLabel" xml:space="preserve"><value>Device Code</value></data>
+  <data name="CameraEnableLabel" xml:space="preserve"><value>Enable Camera</value></data>
+  <data name="AlgoEnableLabel" xml:space="preserve"><value>Enable Algorithm</value></data>
+  <data name="BackgroundEnableLabel" xml:space="preserve"><value>Show Background</value></data>
+  <data name="ExitConfirmation" xml:space="preserve"><value>Are you sure you want to close?</value></data>
+  <data name="ExitConfirmationTitle" xml:space="preserve"><value>Exit Confirmation</value></data>
+  <data name="NoPermissionCloseSoftware" xml:space="preserve"><value>You do not have permission to close the software.</value></data>
+  <data name="CloseSoftware" xml:space="preserve"><value>Close Software</value></data>
+  <data name="LightInitFailed" xml:space="preserve"><value>Light initialization failed</value></data>
+  <data name="AlgorithmLoadError" xml:space="preserve"><value>Algorithm load error</value></data>
+  <data name="CnnAlgorithmLoadError" xml:space="preserve"><value>CNN algorithm load error</value></data>
+  <data name="UserNotFoundLogin" xml:space="preserve"><value>User not found. Please check whether the input card ID is correct.</value></data>
+  <data name="LoginFailedTitle" xml:space="preserve"><value>Login Failed</value></data>
+  <data name="ExecutingRequest" xml:space="preserve"><value>Executing: {0}</value></data>
+  <data name="RequestDataLog" xml:space="preserve"><value>Request data: {0}</value></data>
+  <data name="ResponseDataLog" xml:space="preserve"><value>Response data: {0}</value></data>
+  <data name="ProcessingRequestError" xml:space="preserve"><value>Error while processing request: {0}</value></data>
+  <data name="ReceivedDetectionTask" xml:space="preserve"><value>Received detection task</value></data>
+  <data name="DetectionFailedReason" xml:space="preserve"><value>Detection failed. Reason: {0}</value></data>
+  <data name="WriteWarningLogFailed" xml:space="preserve"><value>Failed to write warning log</value></data>
+  <data name="WriteWarningLogError" xml:space="preserve"><value>Error while writing warning log: {0}</value></data>
+  <data name="DetectingImage" xml:space="preserve"><value>Detecting image {0}</value></data>
+  <data name="RecognitionFinishedPendingPush" xml:space="preserve"><value>Recognition finished, pending push</value></data>
+  <data name="PushCompletedGetResult" xml:space="preserve"><value>Push completed, fetching result</value></data>
+  <data name="SavingDataFrame" xml:space="preserve"><value>Saving data frame</value></data>
+  <data name="SaveDataFrameError" xml:space="preserve"><value>Error saving data frame</value></data>
+  <data name="ClearAndPushNewData" xml:space="preserve"><value>Clearing data and pushing new data</value></data>
+  <data name="ReturnData" xml:space="preserve"><value>Returning data</value></data>
+  <data name="InitSystemFailedCheckConnections" xml:space="preserve"><value>System initialization failed. Please check camera, light, PLC, and WCS connections one by one.</value></data>
+  <data name="InitPartialFailedCameraReady" xml:space="preserve"><value>System initialization partially failed, but the camera module is ready. Entering partially available state.</value></data>
+  <data name="InitCheckCameraReadyError" xml:space="preserve"><value>Error occurred while checking camera readiness after initialization failure</value></data>
+  <data name="BackgroundThreadTimeout" xml:space="preserve"><value>Background thread did not terminate normally before timeout</value></data>
+  <data name="TrayTypeNotSelected" xml:space="preserve"><value>No tray type selected</value></data>
+  <data name="BatteryTypeNotSelected" xml:space="preserve"><value>No battery type selected</value></data>
+  <data name="ClearAllSelectedBoxesConfirm" xml:space="preserve"><value>Are you sure you want to clear all selected boxes? This will delete all ROI boxes.</value></data>
+  <data name="ConfirmOperationTitle" xml:space="preserve"><value>Confirm Operation</value></data>
+  <data name="AutoGenerateRoiConfirm" xml:space="preserve"><value>Are you sure you want to auto-generate ROIs? This will overwrite all current ROI settings.</value></data>
+  <data name="AutoSortRoiConfirm" xml:space="preserve"><value>Are you sure you want to auto-sort ROIs? This will rearrange all ROIs based on the current channel order.</value></data>
+  <data name="UnsavedChangesDetected" xml:space="preserve"><value>Unsaved changes were detected. Do you want to save them?</value></data>
+  <data name="SaveConfirmationTitle" xml:space="preserve"><value>Save Confirmation</value></data>
+  <data name="UnsavedChangesWillBeLost" xml:space="preserve"><value>Warning: unsaved changes will be lost.</value></data>
+  <data name="UsernameCannotBeEmptyPrompt" xml:space="preserve"><value>Username cannot be empty</value></data>
+  <data name="RfCannotBeEmptyPrompt" xml:space="preserve"><value>RF cannot be empty</value></data>
+  <data name="SelectTrayToDelete" xml:space="preserve"><value>Please select the tray to delete</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>Save failed: {0}</value></data>
+  <data name="ReconnectCameraSuccess" xml:space="preserve"><value>Reconnect camera {0} succeeded</value></data>
+  <data name="ReconnectCameraFailure" xml:space="preserve"><value>Reconnect camera {0} failed: {1}</value></data>
+  <data name="InvalidValueSaveFailed" xml:space="preserve"><value>Invalid value detected. Save failed. Error: {0}</value></data>
+  <data name="ReallyGiveUp" xml:space="preserve"><value>Are you sure you want to give up?</value></data>
+  <data name="GiveUpConfirmation" xml:space="preserve"><value>Give Up Confirmation</value></data>
+  <data name="OperatorLogout" xml:space="preserve"><value>{0} logged out</value></data>
+  <data name="OperatorLogin" xml:space="preserve"><value>{0} logged in</value></data>
+  <data name="ScanEndTaskReceived" xml:space="preserve"><value>Tray departure task received. Preparing to end the current scan flow.</value></data>
+  <data name="ScanEndTaskCompleted" xml:space="preserve"><value>Tray departure task completed. Flow reset.</value></data>
+  <data name="ScanTaskFailedNoBatteryRecipe" xml:space="preserve"><value>Scan task failed: no battery recipe selected</value></data>
+  <data name="ScanTaskFailed" xml:space="preserve"><value>Scan task failed: {0}</value></data>
+  <data name="WcsAddressBuildFailed" xml:space="preserve"><value>Scan task failed: unable to build BatteryCheck address from WCS IP/port</value></data>
+  <data name="CallingWcsBatteryCheck" xml:space="preserve"><value>Calling WCS BatteryCheck, Url={0}, Request={1}</value></data>
+  <data name="WcsBatteryCheckFailed" xml:space="preserve"><value>WCS BatteryCheck failed: Status={0}, Response={1}</value></data>
+  <data name="WcsBatteryCheckParseFailed" xml:space="preserve"><value>Failed to parse WCS BatteryCheck response: {0}</value></data>
+  <data name="WcsBatteryCheckBusinessFailed" xml:space="preserve"><value>WCS BatteryCheck business failure: Code={0}, Message={1}</value></data>
+  <data name="WcsBatteryCheckSucceeded" xml:space="preserve"><value>WCS BatteryCheck succeeded: {0}</value></data>
+  <data name="WcsBatteryCheckException" xml:space="preserve"><value>Exception occurred while calling WCS BatteryCheck</value></data>
+  <data name="CameraInitCompleted" xml:space="preserve"><value>[Camera Init] Completed: Total={0}, Success={1}, Failed={2}</value></data>
+  <data name="CameraReleaseSuccess" xml:space="preserve"><value>Camera[{0}] resource release succeeded, stage: {1}</value></data>
+  <data name="CameraReleaseFailed" xml:space="preserve"><value>Camera[{0}] resource release failed, stage: {1}, error: {2}</value></data>
+  <data name="CameraReconnectManualSuccess" xml:space="preserve"><value>Manual reconnect of camera[{0}] succeeded</value></data>
+  <data name="CameraReconnectManualFailed" xml:space="preserve"><value>Manual reconnect of camera[{0}] failed: {1}</value></data>
+  <data name="CameraListenerThreadException" xml:space="preserve"><value>Camera listener thread exception</value></data>
+  <data name="CameraConnectSuccess" xml:space="preserve"><value>Camera[{0}] connected successfully</value></data>
+  <data name="CameraConnectFailed" xml:space="preserve"><value>Camera[{0}] connection failed, error: {1}</value></data>
+  <data name="LogExecutingRequest" xml:space="preserve"><value>Executing: {RequestName}</value></data>
+  <data name="LogRequestData" xml:space="preserve"><value>Request data: {Data}</value></data>
+  <data name="LogResponseData" xml:space="preserve"><value>Response data: {Data}</value></data>
+  <data name="LogProcessingRequestError" xml:space="preserve"><value>Request handling failed: {Request}</value></data>
+  <data name="LogReceivedDetectionTask" xml:space="preserve"><value>Received detection task</value></data>
+  <data name="LogWriteWarningFailed" xml:space="preserve"><value>Failed to write warning log</value></data>
+  <data name="LogWriteWarningError" xml:space="preserve"><value>Error while writing warning log ex: {Error}</value></data>
+  <data name="LogDetectingImage" xml:space="preserve"><value>Detecting image {ImageIndex}</value></data>
+  <data name="LogRecognitionFinished" xml:space="preserve"><value>Recognition completed. Preparing data push.</value></data>
+  <data name="LogPushCompleted" xml:space="preserve"><value>Data push completed. Retrieving result.</value></data>
+  <data name="LogSavingDataFrame" xml:space="preserve"><value>Saving data frame</value></data>
+  <data name="LogSaveDataFrameError" xml:space="preserve"><value>Failed to save data frame</value></data>
+  <data name="LogClearAndPushNewData" xml:space="preserve"><value>Clearing current data and pushing updated data</value></data>
+  <data name="LogReturnData" xml:space="preserve"><value>Returning result data</value></data>
+  <data name="LogLightConnectFailed" xml:space="preserve"><value>[Light Connection] Failed. Type={Type}, COM={Com}, Baud={Baud}</value></data>
+  <data name="LogLightGetInstanceFailed" xml:space="preserve"><value>[Light Connection] Instance acquisition failed. Type={Type}, COM={Com}, Guid={Guid}</value></data>
+  <data name="LogLightConnectSuccess" xml:space="preserve"><value>[Light Connection] Succeeded. Type={Type}, COM={Com}, Guid={Guid}</value></data>
+  <data name="LogLightInitCompleted" xml:space="preserve"><value>[Light Initialization] Completed. Success={SuccessCount}, Failed={FailCount}</value></data>
+  <data name="LogAlgoLoadResult" xml:space="preserve"><value>Algorithm load result: {Result}</value></data>
+  <data name="LogLightInitFailed" xml:space="preserve"><value>Light initialization failed</value></data>
+  <data name="LogPlcInitTimeout" xml:space="preserve"><value>[PLC Initialization] Timed out ({TimeoutMs} ms). Address={Address}. Manual retry is available.</value></data>
+  <data name="LogPlcInitCompleted" xml:space="preserve"><value>[PLC Initialization] Completed. Address={Address}</value></data>
+  <data name="LogPlcInitCanceled" xml:space="preserve"><value>[PLC Initialization] Canceled. Address={Address}</value></data>
+  <data name="LogPlcInitFailed" xml:space="preserve"><value>[PLC Initialization] Failed. Address={Address}</value></data>
+  <data name="LogScanEndTaskReceived" xml:space="preserve"><value>Tray departure task received. Preparing to close the current scan cycle.</value></data>
+  <data name="LogScanEndTaskCompleted" xml:space="preserve"><value>Tray departure task completed. Scan flow reset.</value></data>
+  <data name="LogScanTaskNoBatteryRecipe" xml:space="preserve"><value>Scan task failed: no battery recipe selected</value></data>
+  <data name="LogScanTaskFailed" xml:space="preserve"><value>Scan task failed: {Error}</value></data>
+  <data name="LogBuildBatteryCheckUrlFailed" xml:space="preserve"><value>Scan task failed: unable to construct the BatteryCheck URL from the WCS IP/port settings</value></data>
+  <data name="LogCallWcsBatteryCheck" xml:space="preserve"><value>Calling WCS BatteryCheck, Url={Url}, Request={RequestBody}</value></data>
+  <data name="LogWcsBatteryCheckFailed" xml:space="preserve"><value>WCS BatteryCheck request failed. Status={Status}, Response={ResponseBody}</value></data>
+  <data name="LogWcsBatteryCheckParseFailed" xml:space="preserve"><value>Failed to parse the WCS BatteryCheck response: {ResponseBody}</value></data>
+  <data name="LogWcsBatteryCheckBusinessFailed" xml:space="preserve"><value>WCS BatteryCheck returned a business error. Code={Code}, Message={Message}</value></data>
+  <data name="LogWcsBatteryCheckSuccess" xml:space="preserve"><value>WCS BatteryCheck succeeded: {ResponseBody}</value></data>
+  <data name="LogWcsBatteryCheckException" xml:space="preserve"><value>Exception occurred while calling WCS BatteryCheck</value></data>
+  <data name="LogCameraInitCompleted" xml:space="preserve"><value>[Camera Initialization] Completed. Total={TotalCount}, Success={SuccessCount}, Failed={FailCount}</value></data>
+  <data name="LogCameraReleaseSuccess" xml:space="preserve"><value>Camera[{CameraIndex}] resources released successfully. Stage={Stage}</value></data>
+  <data name="LogCameraReleaseFailed" xml:space="preserve"><value>Camera[{CameraIndex}] resource release failed. Stage={Stage}, Error={Error}</value></data>
+  <data name="LogManualReconnectSuccess" xml:space="preserve"><value>Manual reconnect succeeded for camera[{CameraIndex}]</value></data>
+  <data name="LogManualReconnectFailed" xml:space="preserve"><value>Manual reconnect failed for camera[{CameraIndex}]: {Error}</value></data>
+  <data name="LogCameraListenerException" xml:space="preserve"><value>Camera monitoring thread encountered an exception</value></data>
+  <data name="LogCameraConnectSuccess" xml:space="preserve"><value>Camera[{CameraIndex}] connected successfully</value></data>
+  <data name="LogCameraConnectFailed" xml:space="preserve"><value>Camera[{CameraIndex}] connection failed, error: {Error}</value></data>
+  <data name="LogOperatorLogout" xml:space="preserve"><value>User signed out: {UserName}</value></data>
+  <data name="LogOperatorLogin" xml:space="preserve"><value>User signed in: {UserName}</value></data>
+  <data name="LogSystemInitFailed" xml:space="preserve"><value>System initialization failed. Please verify the camera, light, PLC, and WCS connections.</value></data>
+  <data name="LogSystemInitPartialFailed" xml:space="preserve"><value>System initialization partially failed, but the camera module is ready. Entering a partially available state.</value></data>
+  <data name="LogCheckCameraReadyAfterInitFailed" xml:space="preserve"><value>An error occurred while checking camera readiness after initialization failure</value></data>
+  <data name="LogBackgroundThreadTimeout" xml:space="preserve"><value>The background thread did not shut down cleanly before the timeout</value></data>
+  <data name="LogAttemptToDisplayNullTray" xml:space="preserve"><value>Attempted to display a null tray</value></data>
+  <data name="LogResult" xml:space="preserve"><value>Result: {Result}</value></data>
+  <data name="LogAddPallet" xml:space="preserve"><value>Add pallet</value></data>
+  <data name="LogDeletePallet" xml:space="preserve"><value>Delete pallet {PalletType}</value></data>
+  <data name="LogAffectedRows" xml:space="preserve"><value>Affected {Count} rows</value></data>
 </root>

@@ -29,7 +29,7 @@ namespace TrayScanStandard.Apis
             {
                 await Task.Delay(1000);
             }
-            logger.LogInformation("收到检测任务");
+            logger.LogInformation(Loc.Get("LogReceivedDetectionTask"));
 
             if (MainStorage.SelectBattery is null) return new QRCodeResult() { ErrorCode = ErrorType.SomeResultError };
 

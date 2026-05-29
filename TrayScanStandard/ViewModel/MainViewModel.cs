@@ -55,7 +55,7 @@ namespace TrayScanStandard.ViewModel
         [RelayCommand]
         public async Task SignOut()
         {
-            Logger.LogInformation("{username} 登出", Username);
+            Logger.LogInformation(Loc.Get("LogOperatorLogout"), Username);
 
             // _authenticationStateProvider.
             await Mediator.Send(new LogOutCommand());
@@ -91,7 +91,7 @@ namespace TrayScanStandard.ViewModel
                 }
                 catch (Exception ex)
                 {
-                    logger.LogError(ex, "系统初始化失败,请逐一检查相机、光源、PLC、WCS连接状态");
+            logger.LogError(ex, Loc.Get("LogSystemInitFailed"));
 
                     // 兜底：若相机已初始化成功，则允许进入“可用”状态，避免页面被整体阻断。
                     try
@@ -100,12 +100,12 @@ namespace TrayScanStandard.ViewModel
                         if (scanCameraService.BcrBorderViewModels.Length > 0)
                         {
                             initSuccess = true;
-                            logger.LogWarning("系统初始化部分失败，但相机模块已就绪，进入部分可用状态");
+                logger.LogWarning(Loc.Get("LogSystemInitPartialFailed"));
                         }
                     }
                     catch (Exception innerEx)
                     {
-                        logger.LogError(innerEx, "初始化失败后检查相机就绪状态时发生错误");
+                logger.LogError(innerEx, Loc.Get("LogCheckCameraReadyAfterInitFailed"));
                     }
                 }
                 finally
@@ -125,7 +125,7 @@ namespace TrayScanStandard.ViewModel
                     IsLock = user.Identity.IsAuthenticated ? Visibility.Collapsed : Visibility.Visible;
                     if (user.Identity.IsAuthenticated)
                         Username = $"{user.GetUserName()}({user.GetUserRole()})";
-                    logger.LogInformation("{username} 登录", Username);
+            logger.LogInformation(Loc.Get("LogOperatorLogin"), Username);
                     // 输出切换后用户名称
                     // Console.WriteLine(IsLock);
 
@@ -167,7 +167,7 @@ namespace TrayScanStandard.ViewModel
                 if (!_someThread.Join(TimeSpan.FromSeconds(2)))
                 {
                     // 如果线程未能优雅停止，则显示日志警告。
-                    Logger?.LogWarning("后台线程在超时后未正常终止");
+            Logger?.LogWarning(Loc.Get("LogBackgroundThreadTimeout"));
                 }
             }
 

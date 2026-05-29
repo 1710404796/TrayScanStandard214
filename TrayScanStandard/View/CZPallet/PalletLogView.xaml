@@ -6,39 +6,48 @@
       xmlns:local="clr-namespace:TrayScanStandard.View.CZPallet"
       mc:Ignorable="d" 
       xmlns:lang="clr-namespace:TrayScanStandard.Properties"
+      xmlns:i18n="clr-namespace:TrayScanStandard"
       Loaded="Page_Loaded"
       d:DataContext="{d:DesignInstance Type=local:PalletLogView}"
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="扫码日志界面">
+      Title="{i18n:Loc Key=NavigationScanLog}">
 
-    <Grid>
+    <Grid Margin="20">
 
         <Grid.RowDefinitions>
-            <RowDefinition Height="50"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
             <RowDefinition></RowDefinition>
         </Grid.RowDefinitions>
 
-        <StackPanel Orientation="Horizontal" Margin="5">
+        <StackPanel Orientation="Vertical">
+            <TextBlock Text="{i18n:Loc Key=NavigationScanLog}"
+                       FontSize="24"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,16"
+                       Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"/>
 
-            <Button Content="查询" Command="{Binding ViewModel.SearchCommand}"/>
+        <WrapPanel Margin="0,0,0,16">
 
-            <DatePicker SelectedDate="{Binding ViewModel.StartTime}" Margin="10,0,0,0"/>
+            <Button Width="100" Height="34" Content="{i18n:Loc Key=Query}" Command="{Binding ViewModel.SearchCommand}"/>
+
+            <DatePicker SelectedDate="{Binding ViewModel.StartTime}" Margin="10,0,0,0" Height="32"/>
 
             <TextBlock 
                 VerticalAlignment="Center" 
                 Margin="10,0,0,0"
                 Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                Text="至"/>
+                Text="{i18n:Loc Key=To}"/>
 
-            <DatePicker SelectedDate="{Binding ViewModel.EndTime}" Margin="10,0,0,0"/>
+            <DatePicker SelectedDate="{Binding ViewModel.EndTime}" Margin="10,0,0,0" Height="32"/>
 
             <TextBlock 
                 VerticalAlignment="Center" 
                 Margin="10,0,0,0"
                 Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                Text="托盘条码"/>
+                Text="{i18n:Loc Key=TrayBarcode}"/>
             <TextBox 
-                Width="150"
+                Width="160"
+                Height="32"
                 Margin="10,0,0,0" 
                 Text="{Binding ViewModel.Code}"
                 VerticalContentAlignment="Center"/>
@@ -47,25 +56,35 @@
                 VerticalAlignment="Center" 
                 Margin="10,0,0,0"
                 Foreground="{DynamicResource SystemControlPageTextBaseHighBrush}"
-                Text="显示条目"/>
+                Text="{i18n:Loc Key=DisplayItems}"/>
             <TextBox 
-                Width="150" 
+                Width="100" 
+                Height="32"
                 Margin="10,0,0,0" 
                 Text="{Binding ViewModel.LogNum}"
                 VerticalContentAlignment="Center"/>
 
             <Button 
-                Content="{x:Static lang:Resources.DeriveCVS}" 
+                Content="{i18n:Loc Key=DeriveCVS}" 
+                Width="110"
+                Height="34"
                 Margin="10,0,0,0"
                 Command="{Binding ViewModel.ExportCommand}"/>
 
             <Button 
-                Content="导出全部" 
+                Content="{i18n:Loc Key=ExportAll}" 
+                Width="110"
+                Height="34"
                 Margin="10,0,0,0"
                 Command="{Binding ViewModel.ExportAllCommand}"/>
 
+        </WrapPanel>
         </StackPanel>
 
+        <Border Grid.Row="1"
+                Padding="12"
+                CornerRadius="10"
+                Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
         <DataGrid 
             Grid.Row="1" 
             CanUserAddRows="False"
@@ -74,25 +93,25 @@
 
             <DataGrid.Columns>
 
-                <DataGridCheckBoxColumn Header="勾选" Binding="{Binding IsSelect}" IsReadOnly="False"/>
+                <DataGridCheckBoxColumn Header="{i18n:Loc Key=SelectItem}" Binding="{Binding IsSelect}" IsReadOnly="False"/>
 
-                <DataGridTextColumn Header="托盘条码" Binding="{Binding PalletCode}"/>
+                <DataGridTextColumn Header="{i18n:Loc Key=TrayBarcode}" Binding="{Binding PalletCode}"/>
                 
-                <DataGridTextColumn Header="扫码时间" Binding="{Binding ZuPanTime}"/>
+                <DataGridTextColumn Header="{i18n:Loc Key=ScanTime}" Binding="{Binding ZuPanTime}"/>
                 
-                <DataGridTextColumn Header="通道数量" Binding="{Binding ChannelCount}"/>
+                <DataGridTextColumn Header="{i18n:Loc Key=ChannelCount}" Binding="{Binding ChannelCount}"/>
                 
-                <DataGridTextColumn Header="识别条码数" Binding="{Binding RealCount}"/>
+                <DataGridTextColumn Header="{i18n:Loc Key=RecognizedBarcodeCount}" Binding="{Binding RealCount}"/>
 
                 <!--<DataGridTextColumn Header="托盘信息" Binding="{Binding }" ></DataGridTextColumn>-->
 
-                <DataGridTemplateColumn Header="托盘信息">
+                <DataGridTemplateColumn Header="{i18n:Loc Key=TrayInfo}">
 
                     <DataGridTemplateColumn.CellTemplate>
 
                         <DataTemplate>
 
-                            <Button Content="托盘内容"
+                            <Button Content="{i18n:Loc Key=TrayContent}"
                                     Tag="{Binding }"  
                                     HorizontalAlignment="Stretch"
                                     Width="Auto"
@@ -105,5 +124,6 @@
                 </DataGridTemplateColumn>
             </DataGrid.Columns>
         </DataGrid>
+        </Border>
     </Grid>
 </Page>

@@ -114,7 +114,7 @@
         <Setter Property="Background" Value="#E3E3E3"/>
         <Setter Property="Cursor" Value="Hand"/>
         <Setter Property="BorderThickness" Value="1"/>
-        
+
         <Setter Property="Height" Value="25"/>
         <Setter Property="Width" Value="35"/>
         <Setter Property="Foreground" Value="White"/>
@@ -216,46 +216,34 @@
         <Setter Property="Foreground" Value="{DynamicResource PrimaryGrayColor}"/>
         <Setter Property="Cursor" Value="Hand"/>
         <Setter Property="FontWeight" Value="Normal"/>
-        <Setter Property="FontSize" Value="15"/>
-        <Setter Property="Height" Value="40"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Height" Value="42"/>
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type RadioButton}">
                     <Border x:Name="menuButton"  Background="{TemplateBinding Background}" BorderThickness="{TemplateBinding BorderThickness}">
                         <Grid>
                             <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="45"/>
                                 <ColumnDefinition/>
                             </Grid.ColumnDefinitions>
 
                             <!-- Selected  -->
-                            <Border x:Name="btnSelected" Grid.ColumnSpan="2"  CornerRadius="4" Width="210" HorizontalAlignment="Right"/>
-
-                            <!-- Indicator -->
-                            <Rectangle Name="Indicator" HorizontalAlignment="Left" Width="4" Height="40" VerticalAlignment="Center" RadiusX="2" RadiusY="2"/>
-
-                            <!-- Icon -->
-                            <Path x:Name="Icon" Data="{Binding Tag, RelativeSource={RelativeSource AncestorType={x:Type RadioButton}}}" Height="24" Width="24" Stretch="None" Fill="{DynamicResource PrimaryGrayColor}" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="0 0 5 0"/>
+                            <Border x:Name="btnSelected" Grid.ColumnSpan="1" CornerRadius="4" Margin="8,4,8,4"/>
 
                             <!-- Text -->
-                            <TextBlock x:Name="txtName" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="12 0 0 0"
-                                                Grid.Column="1" Text="{TemplateBinding Content}" Foreground="{TemplateBinding Foreground}"
+                            <TextBlock x:Name="txtName" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="18 0 18 0"
+                                                Grid.Column="0" Text="{TemplateBinding Content}" Foreground="{TemplateBinding Foreground}"
                                                 FontWeight="{TemplateBinding FontWeight}"
+                                                TextWrapping="NoWrap"
+                                                TextTrimming="CharacterEllipsis"
                                                 FontSize="{TemplateBinding FontSize}"/>
                         </Grid>
                     </Border>
                     <ControlTemplate.Triggers>
                         <Trigger Property="IsMouseOver" Value="True">
                             <Setter TargetName="txtName" Property="Foreground" Value="{DynamicResource PrimaryBlueColor}"/>
-                            <Setter TargetName="Icon" Property="Fill" Value="{DynamicResource PrimaryBlueColor}"/>
-                           <!-- Optional 
-                            <Setter TargetName="Indicator" Property="Fill" Value="red"/>
-                            <Setter TargetName="Indicator" Property="Height" Value="20"/>-->
                         </Trigger>
                         <Trigger Property="IsChecked" Value="True">
-                            <Setter TargetName="Icon" Property="Fill" Value="{DynamicResource PrimaryBlueColor}"/>
-                            <Setter TargetName="Indicator" Property="Fill" Value="{DynamicResource PrimaryBlueColor}"/>
-                            <Setter TargetName="Indicator" Property="Height" Value="20"/>
                             <Setter TargetName="btnSelected" Property="Background" Value="{DynamicResource SecundaryGrayColor}"/>
                             <Setter TargetName="txtName" Property="Foreground" Value="{DynamicResource PrimaryBlueColor}"/>
                         </Trigger>
@@ -272,7 +260,7 @@
                 <Setter Property="CornerRadius" Value="3"/>
             </Style>
         </Style.Resources>
-        
+
     </Style>
 
 
@@ -284,7 +272,7 @@
         <!--<Setter Property="Content"></Setter>-->
         <!--<Setter Property="FontSize" Value="18"> </Setter>-->
     </Style>
-    
+
     <!--Start: ComboBoxStyle-->
     <ControlTemplate x:Key="ComboBoxToggleButton"
                  TargetType="{x:Type ToggleButton}">
@@ -318,7 +306,7 @@
                 </VisualStateGroup>
                 <VisualStateGroup x:Name="CheckStates">
                     <VisualState x:Name="Checked">
-     
+
                     </VisualState>
                     <VisualState x:Name="Unchecked" />
                     <VisualState x:Name="Indeterminate" />
@@ -554,15 +542,15 @@
 
 
     <Style x:Key="TabItem1" TargetType="{x:Type TabItem}">
-        
+
         <Style.Resources>
-            
+
             <Style  TargetType="{x:Type Border}">
                 <Setter Property="CornerRadius" Value="5,5,0,0"></Setter>
                 <Setter Property="Margin" Value="0,0,-40,0"></Setter>
                 <Setter Property="BorderBrush" Value="Blue"></Setter>
                 <Setter Property="BorderThickness" Value="10"></Setter>
-                
+
             </Style>
             <!--<Style  TargetType="{x:Type TabPanel}">
                <Style.Resources>
@@ -715,8 +703,10 @@
                                         <ColorAnimationUsingKeyFrames Storyboard.TargetName="Border"
                                                 Storyboard.TargetProperty="(Panel.Background).
                     (SolidColorBrush.Color)">
-                                            --><!--<EasingColorKeyFrame KeyTime="0"
-                                         Value="{StaticResource SelectedBackgroundColor}" />--><!--
+                                            -->
+                                <!--<EasingColorKeyFrame KeyTime="0"
+                                         Value="{StaticResource SelectedBackgroundColor}" />-->
+                                <!--
                                             <EasingColorKeyFrame KeyTime="0"
                                          Value="DarkBlue" />
                                         </ColorAnimationUsingKeyFrames>
@@ -736,7 +726,7 @@
                                     </Storyboard>
                                 </VisualState>
                                 <VisualState x:Name="Normal">
- 
+
                                 </VisualState>
                                 <VisualState x:Name="MouseOver">
                                     <Storyboard>
@@ -756,8 +746,10 @@
                                         <ColorAnimationUsingKeyFrames Storyboard.TargetName="Border"
                                                 Storyboard.TargetProperty="(Panel.Background).
                     (SolidColorBrush.Color)">
-                                            --><!--<EasingColorKeyFrame KeyTime="0"
-                                         Value="{StaticResource SelectedUnfocusedColor}" />--><!--
+                                            -->
+                                <!--<EasingColorKeyFrame KeyTime="0"
+                                         Value="{StaticResource SelectedUnfocusedColor}" />-->
+                                <!--
                                             <EasingColorKeyFrame KeyTime="0"
                                          Value="LightGray" />
                                         </ColorAnimationUsingKeyFrames>
@@ -772,6 +764,6 @@
         </Setter>
     </Style>
     <!--End: ComboBoxStyle-->
-    
-    
+
+
 </ResourceDictionary>

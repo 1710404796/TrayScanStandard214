@@ -37,11 +37,11 @@ namespace TrayScanStandard.View.User
             RoleEnum = RoleEnumList.ElementAt(MType.SelectedIndex);
             if (UserName == null || UserName == "")
             {
-                MessageBox.Show("用户名不能为空");
+                MessageBox.Show(Loc.Get("UsernameCannotBeEmptyPrompt"));
             }
             else if (string.IsNullOrWhiteSpace(mm.Password))
             {
-                MessageBox.Show("RF不能为空");
+                MessageBox.Show(Loc.Get("RfCannotBeEmptyPrompt"));
             }
             else
             {

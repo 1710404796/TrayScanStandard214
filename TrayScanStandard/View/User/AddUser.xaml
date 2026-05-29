@@ -5,20 +5,24 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:TrayScanStandard.View.User"
         xmlns:lang="clr-namespace:TrayScanStandard.Properties"
+        xmlns:i18n="clr-namespace:TrayScanStandard"
         mc:Ignorable="d"
         xmlns:ui="http://schemas.modernwpf.com/2019"
         ui:WindowHelper.UseModernWindowStyle="True"
         WindowStartupLocation="CenterScreen"
-        Title="添加用户" Height="400" Width="400">
-    <Grid>
+        Title="{i18n:Loc Key=AddUser}" Height="360" Width="420">
+    <Grid Margin="24">
+        <Border CornerRadius="10"
+                Padding="22"
+                Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
         <StackPanel Orientation="Vertical">
 
-            <TextBlock HorizontalAlignment="Center" FontSize="22" Margin="0,100,0,0" Text="新增用户信息"/>
+            <TextBlock HorizontalAlignment="Center" FontSize="22" FontWeight="SemiBold" Margin="0,0,0,20" Text="{i18n:Loc Key=AddUserInformation}"/>
 
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,25,0,0">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,14">
 
-                <TextBlock Width="100" VerticalAlignment="Center" Text="用户名:"/>
-                <TextBox Width="150" Height="30" x:Name="UName" VerticalContentAlignment="Center"/>
+                <TextBlock Width="110" VerticalAlignment="Center" Text="{i18n:Loc Key=Username}"/>
+                <TextBox Width="180" Height="32" x:Name="UName" VerticalContentAlignment="Center"/>
 
             </StackPanel>
 
@@ -27,22 +31,23 @@
                 <TextBox Width="150" Height="30" x:Name="RF"  VerticalContentAlignment="Center"></TextBox>
             </StackPanel>-->
 
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,5,0,0">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,14">
 
                 <TextBlock Width="100" VerticalAlignment="Center" Text="RFID:"/>
-                <PasswordBox Width="150" Height="30" x:Name="mm" VerticalContentAlignment="Center"/>
+                <PasswordBox Width="180" Height="32" x:Name="mm" Margin="10,0,0,0" VerticalContentAlignment="Center"/>
 
             </StackPanel>
 
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,5,0,0">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,0">
 
-                <TextBlock Width="100" VerticalAlignment="Center" Text="权限:" />
-                <ComboBox ItemsSource="{Binding RoleList}" Width="150" Height="30" x:Name="MType" VerticalContentAlignment="Center" SelectedIndex="0"/>
+                <TextBlock Width="110" VerticalAlignment="Center" Text="{i18n:Loc Key=Permissions}" />
+                <ComboBox ItemsSource="{Binding RoleList}" Width="180" Height="32" x:Name="MType" VerticalContentAlignment="Center" SelectedIndex="0"/>
 
             </StackPanel>
 
-            <Button Width="100" Margin="150,30,10,0" Click="Button_Click" Height="30" Content="添加"/>
+            <Button Width="120" Margin="0,22,0,0" HorizontalAlignment="Center" Click="Button_Click" Height="34" Content="{i18n:Loc Key=Add}"/>
 
         </StackPanel>
+        </Border>
     </Grid>
 </Window>

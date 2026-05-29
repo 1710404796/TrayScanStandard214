@@ -9,13 +9,17 @@
         ui:WindowHelper.UseModernWindowStyle="True"
         Title="PalletDetailWindow" Height="850" Width="800">
 
-    <Grid>
+    <Grid Margin="16">
 
+        <Border Padding="12"
+                CornerRadius="14"
+                Background="{DynamicResource SystemControlBackgroundAltHighBrush}">
         <ScrollViewer>
 
             <local:PalletView x:Name="palletv"/>
 
         </ScrollViewer>
+        </Border>
 
     </Grid>
 </Window>
